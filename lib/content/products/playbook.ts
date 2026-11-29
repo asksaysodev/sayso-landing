@@ -20,7 +20,7 @@ export const playbook: ProductEntry = {
     {
       step: 'Upload your scripts to Sayso',
       description:
-        'Add your own scripts, frameworks, or talk tracks to Playbook. Paste them in or upload a file. Organize them by lead type, scenario, or whatever system works for your team.',
+        'Add your own scripts, frameworks, or talk tracks to Playbook. Paste them in or [upload a file](/help/desktop-app/upload-playbooks/). Organize them by lead type, scenario, or whatever system works for your team.',
     },
     {
       step: 'Select a script before your call',
@@ -30,7 +30,7 @@ export const playbook: ProductEntry = {
     {
       step: 'Your script appears during the call',
       description:
-        'Playbook displays your material on screen alongside Cue\u2019s live guidance prompts. Both work together so you have structure and real-time guidance in the same view.',
+        'Playbook displays your material on screen [alongside Cue\u2019s live guidance prompts](/help/agents/use-playbooks-on-calls/). Both work together so you have structure and real-time guidance in the same view.',
     },
     {
       step: 'Stay on track without memorizing',

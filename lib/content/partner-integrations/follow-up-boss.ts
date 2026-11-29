@@ -19,12 +19,12 @@ export const followUpBoss: PartnerIntegrationEntry = {
     'Sayso integrates with Follow Up Boss to coach agents live on every call: real-time conversation intelligence, automatic notes, and more booked appointments.',
 
   h1: 'Keep your agents from losing opportunities with real-time conversation intelligence',
-  h2: "Sayso's integration with Follow Up Boss changes the way agent performance is managed. Let Sayso guide your agents live, in real time, while you focus on the high-level patterns in your business.",
+  h2: "Sayso's [integration with Follow Up Boss](/help/web-app/connect-follow-up-boss/) changes the way agent performance is managed. Let Sayso guide your agents live, in real time, while you focus on the high-level patterns in your business.",
   heroCtaText: 'See how it works',
 
   valuePropsHeading: 'Imagine if every agent sounded like your best, all the time',
   valuePropsSubheading:
-    'With real-time prompts, scripts on demand, automatic notes, and live market data, every agent gets the support they need to handle each conversation the way your top producer would.',
+    'With real-time prompts, scripts on demand, [automatic notes](/help/agents/send-notes-to-your-crm/), and live market data, every agent gets the support they need to handle each conversation the way your top producer would.',
   valueProps: [
     {
       title: 'Real-time conversation intelligence',

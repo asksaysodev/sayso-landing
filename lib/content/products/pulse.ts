@@ -20,7 +20,7 @@ export const pulse: ProductEntry = {
     {
       step: 'Enter a zip code during your call',
       description:
-        'Type or paste the prospect\u2019s zip code into Pulse while the conversation is happening. No need to open a separate tab or leave Sayso.',
+        'Type or paste the prospect\u2019s zip code into [Pulse](/help/desktop-app/pulse/) while the conversation is happening. No need to open a separate tab or leave Sayso.',
     },
     {
       step: 'Market data appears instantly',
@@ -30,7 +30,7 @@ export const pulse: ProductEntry = {
     {
       step: 'Use the data in your conversation',
       description:
-        'Reference specific numbers to answer questions, set expectations, or guide the prospect toward a decision. The data gives you credibility without needing to memorize stats.',
+        'Reference specific numbers to [answer questions](/help/agents/use-pulse-on-calls/), set expectations, or guide the prospect toward a decision. The data gives you credibility without needing to memorize stats.',
     },
     {
       step: 'Stay in the conversation',

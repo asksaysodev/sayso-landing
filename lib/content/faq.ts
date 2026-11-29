@@ -181,11 +181,11 @@ export const HOME_FAQ_ITEMS: FaqItem[] = [
 export const PRICING_FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Can I cancel anytime?',
-    answer: 'Yes. You can cancel anytime; there are no contracts.',
+    answer: 'Yes. You can [cancel anytime](/help/web-app/cancel-subscription/); there are no contracts.',
   },
   {
     question: 'Is there a contract?',
-    answer: 'No. There are no contracts, and you can cancel anytime.',
+    answer: 'No. There are no contracts, and you can cancel anytime. See [Billing questions](/help/web-app/billing-faq/).',
   },
   {
     question: 'How long does setup take?',
@@ -200,7 +200,7 @@ export const PRICING_FAQ_ITEMS: FaqItem[] = [
   {
     question: 'How does team pricing work?',
     answer:
-      'Teams and Brokerages pricing is custom and based on usage. Early Access Team pricing starts at $369/month and includes implementation, train-the-trainer, and the company dashboard. [Book a demo](/demo/) to get pricing for your team.',
+      'Teams and Brokerages pricing is custom and [based on usage](/help/web-app/how-minutes-work/). Early Access Team pricing starts at $369/month and includes implementation, train-the-trainer, and the company dashboard. [Book a demo](/demo/) to get pricing for your team.',
   },
 ];
 

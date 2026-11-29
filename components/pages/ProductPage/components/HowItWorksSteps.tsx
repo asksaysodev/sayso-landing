@@ -1,6 +1,7 @@
 /** Numbered "How it works" steps for a product page. */
 import { body, column, h2 } from '@/components/pages/contentStyles';
 import type { ProductEntry } from '@/lib/content/products/types';
+import { renderInlineMarkdown } from '@/lib/utils/render-inline-markdown';
 
 interface HowItWorksStepsProps {
   heading?: string;
@@ -22,7 +23,7 @@ export function HowItWorksSteps({ heading, steps }: HowItWorksStepsProps) {
             </span>
             <div>
               <p className="font-sans text-base font-bold text-[#10233A]">{step.step}</p>
-              <p className={`${body} mt-1 !text-[#1D4871]/70`}>{step.description}</p>
+              <p className={`${body} mt-1 !text-[#1D4871]/70`}>{renderInlineMarkdown(step.description)}</p>
             </div>
           </li>
         ))}
