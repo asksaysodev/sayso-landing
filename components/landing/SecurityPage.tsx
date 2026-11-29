@@ -106,8 +106,15 @@ export function SecurityPage() {
             keeps requests for up to 30 days to check for abuse, then deletes them.
           </p>
           <p className="text-base text-[#1D4871]/80 leading-relaxed">
-            Sayso does not keep call recordings: temporary audio files are deleted once processing
-            finishes. We store transcripts, conversation signals and notes, encrypted and
+            <a href="/help/support/privacy-and-data/" className="text-[#2367EE] hover:underline">
+              Sayso does not keep call recordings
+            </a>
+            : temporary audio files are deleted once processing
+            finishes. We store{' '}
+            <a href="/help/web-app/what-is-saved/" className="text-[#2367EE] hover:underline">
+              transcripts, conversation signals and notes
+            </a>
+            , encrypted and
             access-controlled. We only store what is necessary to support the product and improve
             performance.
           </p>

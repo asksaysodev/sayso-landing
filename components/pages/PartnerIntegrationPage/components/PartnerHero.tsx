@@ -10,6 +10,7 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/Button';
 import { WidgetFigure } from '@/components/pages/WidgetFigure';
 import type { PartnerIntegrationEntry } from '@/lib/content/partner-integrations/types';
+import { renderInlineMarkdown } from '@/lib/utils/render-inline-markdown';
 
 interface PartnerHeroProps {
   entry: PartnerIntegrationEntry;
@@ -47,7 +48,7 @@ export function PartnerHero({ entry }: PartnerHeroProps) {
 
         {/* Supporting copy */}
         <p className="mt-6 text-base md:text-lg text-[#556B86] leading-relaxed max-w-2xl mx-auto font-sans">
-          {entry.h2}
+          {renderInlineMarkdown(entry.h2)}
         </p>
 
         {/* CTA */}
