@@ -30,12 +30,12 @@ export const cue: ProductEntry = {
     {
       step: 'Live guidance prompts appear on screen',
       description:
-        'When the moment calls for it, Sayso shows you what to say next: a response to an objection, a follow-up question, or a transition to close for the appointment. The prompts update as the conversation moves.',
+        'When the moment calls for it, Sayso [shows you what to say next](/help/desktop-app/cue/): a response to an objection, a follow-up question, or a transition to close for the appointment. The prompts update as the conversation moves.',
     },
     {
       step: 'Notes are captured automatically',
       description:
-        'As the conversation continues, Sayso is automatically taking notes in structured frameworks, so you can move straight to the next dial without stopping to write anything down.',
+        'As the conversation continues, Sayso is automatically [taking notes in structured frameworks](/help/desktop-app/smart-capture/), so you can move straight to the next dial without stopping to write anything down.',
     },
   ],
   whoItsFor: [

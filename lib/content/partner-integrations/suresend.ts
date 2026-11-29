@@ -18,12 +18,12 @@ export const suresend: PartnerIntegrationEntry = {
     'Sayso integrates with SureSend to coach your agents live on every call. Real-time conversation intelligence, automatic notes, and more booked appointments.',
 
   h1: 'Keep your agents from losing opportunities with real-time conversation intelligence',
-  h2: "Sayso's integration with SureSend changes the way agent performance is managed. Let Sayso guide your agents live, in real time, while you focus on the high-level patterns in your business.",
+  h2: "Sayso's [integration with SureSend](/help/web-app/connect-sure-send/) changes the way agent performance is managed. Let Sayso guide your agents live, in real time, while you focus on the high-level patterns in your business.",
   heroCtaText: 'See how it works',
 
   valuePropsHeading: 'Imagine if every agent sounded like your best, all the time',
   valuePropsSubheading:
-    'With real-time prompts, scripts on demand, automatic notes, and live market data, every agent gets the support they need to handle each conversation the way your top producer would.',
+    'With real-time prompts, scripts on demand, [automatic notes](/help/agents/send-notes-to-your-crm/), and live market data, every agent gets the support they need to handle each conversation the way your top producer would.',
   valueProps: [
     {
       title: 'Real-time conversation intelligence',

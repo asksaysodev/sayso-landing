@@ -1,7 +1,10 @@
 /** /download: a short pitch, the Get Sayso button and the Sayso widget mid-call. */
 import { DownloadButton } from '@/components/landing/DownloadButton';
 import { WidgetFigure } from '@/components/pages/WidgetFigure';
+import Link from 'next/link';
 import { PageHeader } from '@/components/pages/PageHeader';
+
+const link = 'text-[#2367EE] hover:underline';
 
 export function DownloadPage() {
   return (
@@ -9,7 +12,14 @@ export function DownloadPage() {
       <PageHeader
         standalone
         title="Get Sayso"
-        intro="The download takes about a minute, and you can start your first call right after."
+        intro={
+          <p>
+            The download takes about a minute, and you can start your first call right after. See{' '}
+            <Link href="/help/desktop-app/install-on-mac/" className={link}>Install Sayso on a Mac</Link>,{' '}
+            <Link href="/help/desktop-app/install-on-windows/" className={link}>Install Sayso on Windows</Link> and{' '}
+            <Link href="/help/support/system-requirements/" className={link}>System requirements</Link>.
+          </p>
+        }
       >
         <DownloadButton analyticsId="cta-download-page" />
       </PageHeader>

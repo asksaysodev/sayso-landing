@@ -35,7 +35,7 @@ export function HubPage({ config }: HubPageProps) {
           { label: config.section },
         ]}
         title={config.h1}
-        intro={config.introduction}
+        intro={config.introduction && renderInlineMarkdown(config.introduction)}
       />
 
       {/* Quick answers: scannable list with a one-line answer per child page */}

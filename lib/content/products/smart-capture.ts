@@ -25,17 +25,17 @@ export const smartCapture: ProductEntry = {
     {
       step: 'Smart Capture listens and identifies key moments',
       description:
-        'As you and the prospect talk, Smart Capture recognizes important details: motivations, timelines, objections, property preferences, and next steps.',
+        'As you and the prospect talk, [Smart Capture recognizes important details](/help/agents/use-smart-capture-on-calls/): motivations, timelines, objections, property preferences, and next steps.',
     },
     {
       step: 'Notes are organized into a structured framework',
       description:
-        'Instead of a wall of text, your notes are sorted into a consistent format like LPMAMA. Every call produces the same clean structure, whether you made five calls today or fifty.',
+        'Instead of a wall of text, your notes are sorted into a consistent format like [LPMAMA](/help/desktop-app/smart-capture/). Every call produces the same clean structure, whether you made five calls today or fifty.',
     },
     {
       step: 'Review and copy into your CRM',
       description:
-        'When the call ends, your notes are ready. Review them, make any edits, and copy them directly into your CRM. No rewriting, no guessing what was said.',
+        'When the call ends, your notes are ready. Review them, make any edits, and copy them directly into [your CRM](/help/agents/send-notes-to-your-crm/). No rewriting, no guessing what was said.',
     },
   ],
   whoItsFor: [

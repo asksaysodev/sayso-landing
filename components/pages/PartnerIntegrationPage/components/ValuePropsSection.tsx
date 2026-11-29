@@ -7,6 +7,7 @@
 import Carousel from '@/components/ui/Carousel';
 import { panel, section, wash } from '@/components/landing/HomeShared/styles';
 import type { PartnerIntegrationEntry } from '@/lib/content/partner-integrations/types';
+import { renderInlineMarkdown } from '@/lib/utils/render-inline-markdown';
 
 interface ValuePropsSectionProps {
   entry: PartnerIntegrationEntry;
@@ -21,7 +22,7 @@ export function ValuePropsSection({ entry }: ValuePropsSectionProps) {
             {entry.valuePropsHeading}
           </h2>
           <p className="text-base md:text-lg text-[#556B86] leading-relaxed font-sans">
-            {entry.valuePropsSubheading}
+            {renderInlineMarkdown(entry.valuePropsSubheading)}
           </p>
         </div>
 
