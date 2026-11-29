@@ -39,6 +39,18 @@ const VARIANTS: Record<BlogCtaVariant, { heading: string; body: string; label: s
     label: 'See Sayso for team leaders',
     href: '/for/team-leaders/',
   },
+  map: {
+    heading: 'Need similar homes for an address right now?',
+    body: 'Sayso Map finds similar homes for sale near any address and builds a Comp Report you can text to your client.',
+    label: 'Try Sayso Map',
+    href: 'https://map.asksayso.com',
+  },
+  composer: {
+    heading: 'Want a script written for this exact lead?',
+    body: 'Sayso Composer asks six questions about your lead and writes a one-page call script with coaching notes.',
+    label: 'Try Sayso Composer',
+    href: 'https://composer.asksayso.com',
+  },
 };
 
 export function BlogInlineCTA({ variant }: { variant: BlogCtaVariant }) {
