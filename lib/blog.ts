@@ -19,7 +19,7 @@ export interface BlogAuthor {
 }
 
 /** Which one-line call to action follows the second paragraph (see BlogInlineCTA). */
-export const BLOG_CTA_VARIANTS = ['script', 'coaching', 'leads', 'prospecting', 'team'] as const;
+export const BLOG_CTA_VARIANTS = ['script', 'coaching', 'leads', 'prospecting', 'team', 'map', 'composer'] as const;
 export type BlogCtaVariant = (typeof BLOG_CTA_VARIANTS)[number];
 
 export interface BlogPost {
