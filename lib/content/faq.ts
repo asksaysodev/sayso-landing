@@ -185,7 +185,7 @@ export const PRICING_FAQ_ITEMS: FaqItem[] = [
   },
   {
     question: 'Is there a contract?',
-    answer: 'No. There are no contracts, and you can cancel anytime. See [Billing questions](/help/web-app/billing-faq/).',
+    answer: 'No. There are no contracts, and you can cancel anytime.',
   },
   {
     question: 'How long does setup take?',
