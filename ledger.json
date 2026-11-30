@@ -2,9 +2,11 @@
   "version": 1,
   "products": {
     "sayso-web-app": {
-      "sha": "ad588ca3004f62a829176e3e8cd3aba42a17fdc6",
-      "status": "baseline",
-      "at": "2026-11-26T18:00:51.025Z"
+      "sha": "de52895f49b6e8f864729b5cd3eeaef80cdbf45d",
+      "status": "skipped",
+      "at": "2026-11-30T14:01:26.088Z",
+      "note": "This release fixes sign-in, two-factor, sign-out and live conversation bugs in the web app without changing any documented screen, label or step.",
+      "plain": "sign in and sign out bug fixes"
     },
     "sayso-desktop-app": {
       "sha": "1a8727669a1dfff6da9039b38dbb0b6f34cc809c",
