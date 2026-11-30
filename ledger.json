@@ -28,11 +28,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "09564a21eb2fd610a3e7fe0f5a23dc160fb2ca13",
+      "sha": "c2367aa9b9cfc48d98829d50163eec3840413007",
       "status": "skipped",
-      "at": "2026-11-30T13:30:48.659Z",
+      "at": "2026-11-30T14:09:51.777Z",
       "note": "No interface files changed in this release.",
-      "plain": "invite email fixes and behind the scenes cleanup"
+      "plain": "fix so accounts only see their own info"
     }
   }
 }
