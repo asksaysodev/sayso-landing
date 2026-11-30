@@ -14,11 +14,11 @@
       "at": "2026-11-26T18:00:51.025Z"
     },
     "sayso-map": {
-      "sha": "18c4c6d3fe9f6e3ab0fd2eb72e2e6941e617ae86",
-      "status": "skipped",
-      "at": "2026-11-27T22:54:14.345Z",
-      "note": "Sayso Map now sends welcome and plan-change emails whose links can open Settings > Subscription, and phones no longer zoom in when a text box is tapped; no documented task, label or screen changed.",
-      "plain": "new welcome emails and a phone zoom fix"
+      "sha": "3a3e615b033c8946e07bb899ae386a3a671a53eb",
+      "status": "published",
+      "at": "2026-11-30T18:44:47.746Z",
+      "pr": 252,
+      "release": 253
     },
     "sayso-composer": {
       "sha": "bac2d60c4f30535a7a663ae9992e9fc1a65d7640",
