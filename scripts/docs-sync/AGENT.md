@@ -39,6 +39,7 @@ Only state what the release code shows. No features, limits, prices or behavior 
 
 ## What's New
 - Add a bullet only for something a customer can see or use: a new feature, a renamed or moved screen, button or setting, a new email, or a plan or role change they act on. Write what the customer can now do, not how it works.
+- Text only: no screenshots, clips or other images on What's New. Link to the article that shows the feature.
 - Never describe a bug: no "fixed", "no longer", crashes, slowdowns, double counting, security or data issues. A release with only fixes gets no entry. When a release has features and fixes, end its list with one line: "Reliability and performance improvements."
 
 ## Screenshots
