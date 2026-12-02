@@ -57,7 +57,7 @@ export const PHASE_A: Beat[] = [
   Y(1700, 'That’s a lot of driving. Why is being closer to work a big deal for you?'),
   P(1900, 'I’m barely home before the kids go to bed.'),
   K(900, 0),
-  C(700, 'Acknowledge it, ask what a shorter commute would change'),
+  C(700, 'Acknowledge missed bedtimes, ask what evenings with the kids would look like'),
 ];
 
 /**
@@ -67,8 +67,7 @@ export const PHASE_A: Beat[] = [
  */
 export const PHASE_C: Beat[] = [
   K(900, 2),
-  C(1400, 'Validate it, ask if they’re working with an agent'),
-  K(2600, 3),
+  K(2000, 3),
   C(1400, 'Ask what price range feels comfortable'),
   K(2600, 1),
   K(900, 4),

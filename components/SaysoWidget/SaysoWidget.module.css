@@ -499,8 +499,10 @@
   padding: 10px 16px;
   border-radius: 14px;
   font-size: 15px;
+  line-height: 1.4;
   color: #fff;
-  white-space: nowrap;
+  width: max-content;
+  max-width: 420px;
   box-shadow: 0 10px 24px -8px rgba(16, 35, 58, 0.5);
   opacity: 0;
   transform: translateY(-4px);
