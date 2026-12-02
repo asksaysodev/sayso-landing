@@ -73,7 +73,7 @@ export const SAYSO_NOTES: { label: string; value: string }[] = [
   { label: 'Motivation', value: 'Lease ends in May, needs a yard for the dogs' },
   { label: 'Agent', value: 'Not working with anyone' },
   { label: 'Mortgage', value: 'Not pre-approved yet, open to a lender call' },
-  { label: 'Next step', value: 'Showing Saturday at 10' },
+  { label: 'Appointment', value: 'Showing Sat 10am; lender call Thu first' },
 ];
 
 export const AVAILABLE_TODAY: string[] = [
