@@ -9,8 +9,8 @@ import { shot } from '@/components/landing/HomeShared/styles';
 
 export function PersonaStepWidget({ preset }: { preset: Extract<WidgetPreset, 'bar' | 'cues'> }) {
   return (
-    <div className={`${shot} flex h-full items-center justify-center rounded-xl px-3 py-3`}>
-      <WidgetScaler width={604} maxHeight={120}>
+    <div className={`${shot} rounded-xl px-3 py-5 sm:px-8 sm:py-8`}>
+      <WidgetScaler width={604} initialHeight="auto" style={{ aspectRatio: `604 / ${preset === 'cues' ? 264 : 58}` }}>
         <SaysoWidget {...WIDGET_PRESETS[preset]} />
       </WidgetScaler>
     </div>

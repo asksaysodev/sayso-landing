@@ -63,14 +63,14 @@ export function BrokerAdPage() {
           <h2 className="font-hero text-2xl font-extrabold tracking-[-0.02em] text-[#10233A] sm:text-3xl mb-6">
             How Sayso helps during calls
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 gap-4">
             {/* Step 1 */}
             <div className="bg-white rounded-[20px] overflow-hidden shadow-card">
               <div className="px-4 pt-4 pb-2">
                 <h3 className="font-hero text-lg font-bold text-[#10233A] mb-1">1. Turn Sayso on</h3>
                 <p className="text-xs text-[#1D4871]/60">Agents start Sayso when they begin calling</p>
               </div>
-              <div className="h-36 mx-3 mb-3 rounded-xl overflow-hidden">
+              <div className="mx-3 mb-3 rounded-xl overflow-hidden">
                 <PersonaStepWidget preset="bar" />
               </div>
             </div>
@@ -81,7 +81,7 @@ export function BrokerAdPage() {
                 <h3 className="font-hero text-lg font-bold text-[#10233A] mb-1">2. Get live guidance</h3>
                 <p className="text-xs text-[#1D4871]/60">Real-time prompts keep the conversation on track</p>
               </div>
-              <div className="h-36 mx-3 mb-3 rounded-xl overflow-hidden">
+              <div className="mx-3 mb-3 rounded-xl overflow-hidden">
                 <PersonaStepWidget preset="cues" />
               </div>
             </div>

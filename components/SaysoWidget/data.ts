@@ -20,11 +20,11 @@ export const LPMAMA = [
 export const DOT_COLORS = ['#6253B0', '#2F7F8A', '#9A7843', '#879843', '#4E6BA8', '#A5566E'];
 
 export const SAMPLE_NOTES = [
-  'Location: Closer to downtown, for a shorter commute to work.',
+  'Location: Downtown Fort Lauderdale, under 20 min to work',
   'Price: Comfortable up to about $650K.',
-  'Motivation: Less time in the car, more time with the kids.',
+  'Motivation: 1 hr+ commute each way; home after kids’ bedtime; wants to move before school starts in Aug',
   'Agent: Not working with an agent yet.',
-  'Mortgage: Pre-approved with a local lender.',
+  'Mortgage: Pre-approved with Chase to $650k; $200k down; $3k-$4k/mo ideal',
   'Appointment: Touring Saturday at 10 AM.',
 ];
 
@@ -93,8 +93,8 @@ export const PLAYBOOKS: Record<LeadType, PlaybookScript> = {
 
 export const SAMPLE_CUES: Record<LeadType, string[]> = {
   B: [
-    'Ask what a shorter commute would change',
-    'Ask why being closer to work matters',
+    'Ask when they need to be moved in',
+    'Ask what price range feels comfortable',
     'Ask why downtown is important to them',
   ],
   S: [
@@ -131,7 +131,7 @@ export const WIDGET_PRESETS = {
     live: true,
     insightOpen: true,
     time: '0:02:14',
-    cues: ['Validate it, ask about their price range'],
+    cues: ['Ask what happens if they don’t move', 'Ask about their timeline for moving'],
     captured: caps(0, 1, 2, 3),
     note: 2,
     showCursor: true,
@@ -141,7 +141,7 @@ export const WIDGET_PRESETS = {
     live: true,
     insightOpen: true,
     time: '0:02:14',
-    cues: ['Validate it, ask about their price range'],
+    cues: ['Offer two times to tour this weekend'],
     captured: caps(0, 1, 2, 3, 4),
     note: 2,
     showCursor: true,
