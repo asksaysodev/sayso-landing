@@ -130,14 +130,14 @@ export function IsaAdPage() {
           <h2 className="font-hero text-2xl font-extrabold tracking-[-0.02em] text-[#10233A] sm:text-3xl mb-6">
             Sayso supports you during the call.
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 gap-4">
             {/* Step 1 */}
             <div className="bg-white rounded-[20px] overflow-hidden shadow-card">
               <div className="px-4 pt-4 pb-2">
                 <h3 className="font-hero text-lg font-bold text-[#10233A] mb-1">1. Start Sayso</h3>
                 <p className="text-xs text-[#1D4871]/60">Open the app before your next call block</p>
               </div>
-              <div className="h-36 mx-3 mb-3 rounded-xl overflow-hidden">
+              <div className="mx-3 mb-3 rounded-xl overflow-hidden">
                 <PersonaStepWidget preset="bar" />
               </div>
             </div>
@@ -148,7 +148,7 @@ export function IsaAdPage() {
                 <h3 className="font-hero text-lg font-bold text-[#10233A] mb-1">2. Stay organized</h3>
                 <p className="text-xs text-[#1D4871]/60">It captures key details from every conversation automatically</p>
               </div>
-              <div className="h-36 mx-3 mb-3 rounded-xl overflow-hidden">
+              <div className="mx-3 mb-3 rounded-xl overflow-hidden">
                 <PersonaStepWidget preset="cues" />
               </div>
             </div>

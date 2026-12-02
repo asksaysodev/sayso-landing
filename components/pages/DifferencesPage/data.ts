@@ -68,8 +68,8 @@ export const SUMMARY_LINES: string[] = [
 ];
 
 export const SAYSO_NOTES: { label: string; value: string }[] = [
-  { label: 'Location', value: 'Near her sister, same school district' },
-  { label: 'Price', value: 'Stay under $2,800 a month' },
+  { label: 'Location', value: 'Near her sister in midtown, same school district' },
+  { label: 'Price', value: 'Monthly payment under $2,800, $300k-400k purchase price' },
   { label: 'Motivation', value: 'Lease ends in May, needs a yard for the dogs' },
   { label: 'Agent', value: 'Not working with anyone' },
   { label: 'Mortgage', value: 'Not pre-approved yet, open to a lender call' },
