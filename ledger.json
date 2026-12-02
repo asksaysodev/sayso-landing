@@ -28,11 +28,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "c2367aa9b9cfc48d98829d50163eec3840413007",
+      "sha": "d56c6e06567829bd43e3a88be60c2e587c7e8f5d",
       "status": "skipped",
-      "at": "2026-11-30T14:09:51.777Z",
+      "at": "2026-12-02T13:59:39.090Z",
       "note": "No interface files changed in this release.",
-      "plain": "fix so accounts only see their own info"
+      "plain": "testing smarter coaching and desktop app version tracking"
     }
   }
 }
