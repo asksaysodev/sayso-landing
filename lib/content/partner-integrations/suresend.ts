@@ -1,24 +1,24 @@
 import type { PartnerIntegrationEntry } from './types';
 
 /**
- * Sayso + SureSend partner integration page.
+ * Sayso + Sure Send partner integration page.
  *
- * Copy is based on Kuvy's brief. SureSend is positioned as the CRM partner;
+ * Copy is based on Kuvy's brief. Sure Send is positioned as the CRM partner;
  * the demo form at the bottom uses Sayso's existing Sure Send request-demo form.
  */
 export const suresend: PartnerIntegrationEntry = {
   slug: 'suresend',
-  updatedAt: '2026-06-22',
-  partnerName: 'SureSend',
+  updatedAt: '2026-12-03',
+  partnerName: 'Sure Send',
   partnerLogo: '/integrations/suresend-logo-horizontal-blue.png',
-  partnerLogoAlt: 'SureSend CRM logo',
+  partnerLogoAlt: 'Sure Send CRM logo',
 
-  seoTitle: 'Sayso + SureSend Integration | Real-Time Coaching',
+  seoTitle: 'Sayso + Sure Send Integration | Real-Time Coaching',
   seoDescription:
-    'Sayso integrates with SureSend to coach your agents live on every call. Real-time conversation intelligence, automatic notes, and more booked appointments.',
+    'Sayso integrates with Sure Send to coach your agents live on every call. Real-time conversation intelligence, automatic notes, and more booked appointments.',
 
   h1: 'Keep your agents from losing opportunities with real-time conversation intelligence',
-  h2: "Sayso's [integration with SureSend](/help/web-app/connect-sure-send/) changes the way agent performance is managed. Let Sayso guide your agents live, in real time, while you focus on the high-level patterns in your business.",
+  h2: "Sayso's [integration with Sure Send](/help/web-app/connect-sure-send/) changes the way agent performance is managed. Let Sayso guide your agents live, in real time, while you focus on the high-level patterns in your business.",
   heroCtaText: 'See how it works',
 
   valuePropsHeading: 'Imagine if every agent sounded like your best, all the time',
@@ -41,7 +41,7 @@ export const suresend: PartnerIntegrationEntry = {
 
   appointmentsCtaHeadline: 'See how Sayso can help you book 2x more appointments',
   appointmentsCtaSubheading:
-    'Tell us a little about your team and we will show you exactly how Sayso works alongside SureSend on a live call.',
+    'Tell us a little about your team and we will show you exactly how Sayso works alongside Sure Send on a live call.',
   appointmentsCtaButton: 'Request a demo',
 
   demoFormEmbedCode: 'LmIZLgSzGPfy',

@@ -39,7 +39,7 @@ const STATIC_PAGE_UPDATED_AT: Record<string, string> = {
   '/download': '2026-11-06',
   '/products': '2026-05-09',
   '/for': '2026-11-05',
-  '/integrations': '2026-06-23',
+  '/integrations': '2026-12-03',
   '/objections': '2026-11-24',
   '/glossary': '2026-11-24',
   '/help': '2026-11-23',

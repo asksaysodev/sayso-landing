@@ -3,7 +3,7 @@ import type { PartnerIntegrationEntry } from './types';
 /**
  * Sayso + Follow Up Boss partner integration page.
  *
- * Mirrors the SureSend page structure so every partner page stays consistent.
+ * Mirrors the Sure Send page structure so every partner page stays consistent.
  * Copy is based on Kuvy's brief with Follow Up Boss as the CRM partner; the
  * demo form at the bottom uses Sayso's existing Sure Send request-demo form.
  */

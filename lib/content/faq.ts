@@ -100,7 +100,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
           'Not yet; a phone app is coming soon. You can take your cell calls on your computer instead with Windows Phone Link or Calls from iPhone on a Mac.',
       },
       {
-        question: 'How do I take my cell phone calls on my computer?',
+        question: 'How do I take calls from my cell on my computer?',
         answer:
           'On Windows, use Phone Link. It connects your Android phone or iPhone over Bluetooth, and you make and answer calls on your PC. On a Mac, turn on Calls from iPhone: use the same Apple Account and Wi-Fi on both devices, then select Calls from iPhone in FaceTime settings. iPhone Mirroring does not carry calls. Either way the call plays on your computer, and Sayso coaches it. See [Phone Link on Windows](/help/agents/cell-calls-on-windows/) and [iPhone calls on a Mac](/help/agents/iphone-calls-on-mac/).',
       },
