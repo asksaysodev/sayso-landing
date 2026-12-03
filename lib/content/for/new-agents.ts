@@ -2,12 +2,12 @@ import type { UseCaseEntry } from './types';
 
 export const newAgents: UseCaseEntry = {
   slug: 'new-agents',
-  updatedAt: '2026-11-05',
+  updatedAt: '2026-12-03',
   persona: 'New Agents',
   keyword: 'how to get better at cold calling in real estate',
   seoTitle: 'Get Better at Cold Calling in Real Estate - New Agents',
   seoDescription:
-    'New agents freeze when prospects push back. Learn how to get better at cold calling in real estate with real-time AI coaching on every call. Try Sayso.',
+    'New agents freeze when prospects push back. Learn how to get better at cold calling in real estate with real-time AI coaching on every call. Get Sayso.',
   h1: 'How to Get Better at Cold Calling in Real Estate',
   openingEmpathy: [
     'If you are a new real estate agent, the hardest part of getting started is picking up the phone. Knowing how to get better at cold calling in real estate is the difference between building a pipeline and staring at a blank CRM wondering where your first client will come from.',

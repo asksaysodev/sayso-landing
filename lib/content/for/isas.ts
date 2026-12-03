@@ -2,12 +2,13 @@ import type { UseCaseEntry } from './types';
 
 export const isas: UseCaseEntry = {
   slug: 'isas',
-  updatedAt: '2026-11-07',
+  updatedAt: '2026-12-03',
   persona: 'ISAs',
+  primaryCta: 'demo',
   keyword: 'how to improve ISA conversion rates in real estate',
   seoTitle: 'Improve ISA Conversion Rates in Real Estate - ISAs',
   seoDescription:
-    'ISAs lose conversions as call fatigue sets in. Learn how to improve ISA conversion rates in real estate with live AI coaching on every dial. Try Sayso.',
+    'ISAs lose conversions as call fatigue sets in. Learn how to improve ISA conversion rates in real estate with live AI coaching on every dial. Book a demo.',
   h1: 'How to Improve ISA Conversion Rates in Real Estate',
   openingEmpathy: [
     'If you are an [ISA (inside sales agent)](/glossary/isa-real-estate/), your entire job comes down to one number: how many leads you convert into booked appointments. Knowing how to improve ISA conversion rates in real estate is the difference between hitting your targets and watching qualified leads slip through the cracks, call after call.',

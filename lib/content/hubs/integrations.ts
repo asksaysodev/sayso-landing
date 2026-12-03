@@ -6,7 +6,7 @@ const integrationsHub: HubPageConfig = {
   basePath: '/integrations',
   seoTitle: 'Sayso Integrations: Connect Your CRM',
   seoDescription:
-    'Sayso integrates with Follow Up Boss, SureSend, and more. Automatic call notes and real-time coaching that fits your existing workflow.',
+    'Sayso integrates with Follow Up Boss, Sure Send, and more. Automatic call notes and real-time coaching that fits your existing workflow.',
   h1: 'Integrations for Your Workflow',
   introduction:
     'Sayso connects to [the tools you already use](/help/support/compatible-dialers-and-crms/). It is one of the best tools for real estate note taking because notes happen automatically. Call notes sync to your CRM, real-time guidance runs alongside your dialer, and nothing changes about how you work, it just gets better.',
@@ -20,12 +20,12 @@ const integrationsHub: HubPageConfig = {
       linkText: 'Connect Sayso with Follow Up Boss',
     },
     {
-      title: 'SureSend',
+      title: 'Sure Send',
       slug: 'suresend',
       href: '/integrations/partners/suresend',
-      description: 'Live guidance and automatic notes that work right alongside your SureSend workflow.',
+      description: 'Live guidance and automatic notes that work right alongside your Sure Send workflow.',
       keyword: 'suresend AI integration',
-      linkText: 'See how Sayso works with SureSend',
+      linkText: 'See how Sayso works with Sure Send',
     },
   ],
   noKeyword: false,
