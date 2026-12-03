@@ -2,13 +2,13 @@ import type { UseCaseEntry } from './types';
 
 export const teamLeaders: UseCaseEntry = {
   slug: 'team-leaders',
-  updatedAt: '2026-11-07',
+  updatedAt: '2026-12-03',
   persona: 'Team Leaders',
   primaryCta: 'demo',
   keyword: 'how to coach real estate agents on calls at scale',
   seoTitle: 'Coach Real Estate Agents on Calls at Scale - Team Leaders',
   seoDescription:
-    'Your agents sound different when you are not listening. Learn how to coach real estate agents on calls at scale with AI coaching on every conversation. Try Sayso.',
+    'Your agents sound different when you are not listening. Learn how to coach real estate agents on calls at scale with AI coaching on every conversation. Book a demo.',
   h1: 'How to Coach Real Estate Agents on Calls at Scale',
   openingEmpathy: [
     'If you lead a real estate team, you already know the hardest part of the job: figuring out how to coach real estate agents on calls at scale. You can teach scripts in a meeting, review numbers on a dashboard, and hold weekly one-on-ones, but none of that tells you what actually happens when your agents pick up the phone.',

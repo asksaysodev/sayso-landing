@@ -2,12 +2,12 @@ import type { UseCaseEntry } from './types';
 
 export const soloAgents: UseCaseEntry = {
   slug: 'solo-agents',
-  updatedAt: '2026-11-05',
+  updatedAt: '2026-12-03',
   persona: 'Solo Agents',
   keyword: 'how to have better prospecting conversations in real estate',
   seoTitle: 'Better Prospecting Conversations in Real Estate - Solo Agents',
   seoDescription:
-    'Solo agents lose prospects when conversations stall. Learn how to have better prospecting conversations in real estate with live AI coaching on every call. Try Sayso.',
+    'Solo agents lose prospects when conversations stall. Learn how to have better prospecting conversations in real estate with live AI coaching on every call. Get Sayso.',
   h1: 'How to Have Better Prospecting Conversations in Real Estate',
   openingEmpathy: [
     'If you are a solo real estate agent, you already know the biggest challenges every solo agent faces are 1) finding leads and 2) converting leads when you talk to them on the phone. Knowing how to have better conversations in real estate is the difference between booking the appointment and hearing "I will think about it."',

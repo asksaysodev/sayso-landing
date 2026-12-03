@@ -21,7 +21,7 @@ export const FIT_CARDS: FitCard[] = [
       kind: 'logos',
       logos: [
         { src: '/integrations/follow-up-boss-logo.png', alt: 'Follow Up Boss', width: 489, height: 187 },
-        { src: '/integrations/suresend-logo-horizontal-blue.png', alt: 'SureSend', width: 1980, height: 391 },
+        { src: '/integrations/suresend-logo-horizontal-blue.png', alt: 'Sure Send', width: 1980, height: 391 },
       ],
     },
     link: { label: 'See integrations', href: '/integrations/' },
@@ -32,7 +32,7 @@ export const FIT_CARDS: FitCard[] = [
     art: {
       kind: 'pills',
       small: true,
-      items: ['Mojo Dialer', 'Vulcan7', 'REDX', 'PhoneBurner', 'BatchDialer', 'Kixie', 'Landvoice', 'SureSend'],
+      items: ['Mojo Dialer', 'Vulcan7', 'REDX', 'PhoneBurner', 'BatchDialer', 'Kixie', 'Landvoice', 'Sure Send'],
     },
     link: { label: 'Dialer guides on the blog', href: '/blog/' },
   },

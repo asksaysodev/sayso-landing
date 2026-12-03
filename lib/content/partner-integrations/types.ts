@@ -11,7 +11,7 @@ export interface PartnerIntegrationEntry {
   slug: string;
   /** Date of the last meaningful content change (YYYY-MM-DD). Used as the sitemap lastmod. */
   updatedAt: string;
-  /** Display name of the partner CRM, e.g. "SureSend" */
+  /** Display name of the partner CRM, e.g. "Sure Send" */
   partnerName: string;
   /** Public path to the partner's horizontal logo (works on a light background). */
   partnerLogo: string;
