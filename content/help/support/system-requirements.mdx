@@ -1,10 +1,10 @@
 ---
 title: System requirements
-description: Sayso runs on Mac (macOS 13 or newer) and Windows 10 or 11. You also need a stable internet connection and a dialer that plays the call through your computer.
+description: Sayso runs on Mac (macOS 13 or newer) and Windows 10 or 11. You also need a stable internet connection and a CRM or dialer that places the call through your computer.
 group: reference
 order: 20
-updated: 2026-11-25
-keywords: [requirements, macos, windows, supported, compatible, intel, apple silicon, m1, m2, m3, m4, linux, iphone, android, ipad, chrome]
+updated: 2026-12-02
+keywords: [requirements, macos, windows, supported, compatible, intel, apple silicon, m1, m2, m3, m4, macbook pro, macbook air, imac, mac mini, model year, 2015, 2016, 2017, 2018, monterey, ventura, macbook neo, linux, iphone, android, ipad, chrome, brave, headphones, automatic call detection, restart]
 ---
 
 ## Desktop app
@@ -13,13 +13,29 @@ keywords: [requirements, macos, windows, supported, compatible, intel, apple sil
 |---|---|
 | **Mac** | macOS 13 (Ventura) or newer. There are separate downloads for Apple Silicon (M1 and newer) and Intel Macs. See [Which Mac do I have?](/help/desktop-app/which-mac-chip/) |
 | **Windows** | Windows 10 or Windows 11 |
-| **Meeting detection** | Mac: macOS 14.2 or newer. Windows: Windows 10 or 11. See [Meeting detection](/help/desktop-app/meeting-detection/) |
+| **Automatic call detection** | Mac: macOS 14.2 or newer. Windows: Windows 10 or 11. See [Automatic call detection](/help/desktop-app/meeting-detection/) |
 
 Not supported today: iPhone, iPad, Android phones and tablets, Chromebooks and Linux.
 
 <Callout type="note">
-On macOS 13 through 14.1, Sayso works fully, but meeting detection is not available. You can still open the Coach widget with the Sayso menu or the keyboard shortcut.
+On macOS 13 through 14.1, Sayso works fully, but automatic call detection is not available. You can still open the Coach widget with the Sayso menu or the keyboard shortcut.
 </Callout>
+
+| Mac | Oldest model that works |
+|---|---|
+| MacBook Pro | 2017 |
+| MacBook Air | 2018 |
+| MacBook (12-inch) | 2017 |
+| MacBook Neo | All models |
+| iMac | 2017 |
+| iMac Pro | All models |
+| Mac mini | 2018 |
+| Mac Pro | 2019 |
+| Mac Studio | All models |
+
+Macs from 2016 or earlier can't update their operating system past macOS 12 (Monterey), so they are not compatible with Sayso. All Windows 10 and 11 computers work.
+
+To check your Mac's model and year, click the Apple menu, then <Ui>About This Mac</Ui>.
 
 Download the desktop app from the web app. See [Download Sayso](/help/desktop-app/download-sayso/).
 
@@ -27,20 +43,14 @@ Download the desktop app from the web app. See [Download Sayso](/help/desktop-ap
 
 ## Web app
 
-The web app at [app.asksayso.com](https://app.asksayso.com) works best in **Google Chrome**. Use Chrome for your CRM and dialer too. Safari has held on to the microphone in the past, and its pop-up blocker can get in the way of sign up and checkout.
+The web app at [app.asksayso.com](https://app.asksayso.com) works best in **Google Chrome**. Use Chrome for your CRM and dialer too. Safari has held on to the microphone in the past, and its pop-up blocker can get in the way of sign up and checkout. Brave has similar limits.
 
-## Headphones
+## Calls, audio and your computer
 
-Headphones are optional. Your computer's speakers and built-in microphone work. See [Set up your audio](/help/agents/set-up-your-audio/).
+Your calls have to go through your computer. Any CRM or dialer that places the call in your browser or a desktop app works. CRMs and dialers that only forward calls to your cell phone or a desk phone do not. See [Works with your dialer and CRM](/help/support/compatible-dialers-and-crms/).
 
-## Dialer
+Sayso works better with headphones because they filter out echo and background noise. See [Set up your audio](/help/agents/set-up-your-audio/).
 
-Your calls have to play through your computer. Any dialer that plays the call in your browser or a desktop app works. Calls that ring on your cell phone or a desk phone do not. See [Works with your dialer and CRM](/help/support/compatible-dialers-and-crms/).
+Sayso needs a stable internet connection for live coaching. A slow or patchy connection can delay prompts or leave gaps in your notes. If the connection drops, the Coach widget tries to reconnect.
 
-## Internet connection
-
-Sayso needs a stable connection for live coaching. A slow or patchy connection can delay prompts or leave gaps in your notes. If the connection drops, the Coach widget tries to reconnect.
-
-## Computer performance
-
-Older Intel Macs and older Windows laptops can feel slow with many apps open. Close what you do not need during your dial blocks.
+Restart your computer at least once a day so it doesn't lag. Older Intel Macs and older Windows laptops might feel slow with many apps open, so close what you do not need during your dial blocks.
