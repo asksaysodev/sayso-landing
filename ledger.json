@@ -28,11 +28,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "d56c6e06567829bd43e3a88be60c2e587c7e8f5d",
+      "sha": "eb975a30cb8623024a9f60d62abbd9daeb82830e",
       "status": "skipped",
-      "at": "2026-12-02T13:59:39.090Z",
+      "at": "2026-12-04T15:25:50.984Z",
       "note": "No interface files changed in this release.",
-      "plain": "testing smarter coaching and desktop app version tracking"
+      "plain": "after-call appointment list, smarter call tips, and error tracking fixes"
     }
   }
 }
