@@ -141,9 +141,6 @@ export function ObjectionPage({ entry }: ObjectionPageProps) {
               >
                 {related.title}
               </Link>
-              <span className="text-[#1D4871]/40 text-sm ml-2 font-sans">
-                 - {related.keyword}
-              </span>
             </li>
           ))}
         </ul>

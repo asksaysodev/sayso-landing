@@ -50,13 +50,12 @@ export function FAQ({ headline = 'Common Questions', items }: FAQProps) {
                 }`}
               />
             </button>
-            {openIndex === index && (
-              <div className="px-6 pb-5">
-                <p className="text-[#1D4871]/70 text-base leading-relaxed font-sans">
-                  {item.answer}
-                </p>
-              </div>
-            )}
+            {/* Always in the HTML so crawlers read every answer; hidden until opened. */}
+            <div className="px-6 pb-5" hidden={openIndex !== index}>
+              <p className="text-[#1D4871]/70 text-base leading-relaxed font-sans">
+                {item.answer}
+              </p>
+            </div>
           </div>
         ))}
       </div>

@@ -2,18 +2,18 @@ import type { ObjectionEntry } from './types';
 
 export const priceTooHigh: ObjectionEntry = {
   slug: 'price-too-high',
-  updatedAt: '2026-06-13',
+  updatedAt: '2026-12-05',
   keyword: 'how to handle price objection real estate',
   seoTitle: 'How to Handle Price Objections in Real Estate',
   seoDescription:
-    'Learn how to handle price objection real estate calls with 3 proven response scripts. Redirect pricing concerns into booked appointments with confidence.',
+    'When a prospect says the price is too high, ask what they are comparing it to before you defend the number. Three scripts for buyers and sellers, plus the mistakes to avoid.',
   h1: 'How to Handle "The Price Is Too High" in Real Estate',
   objectionQuote: 'The price is too high.',
   openingParagraph:
-    'Knowing how to handle a price objection in real estate is one of the most valuable skills an agent can sharpen, because "the price is too high" is rarely about the actual number. It usually signals uncertainty about market conditions, affordability, or the value of working with an agent. Here is how to respond without getting defensive.',
+    'When a prospect says "the price is too high," ask what they are comparing it to before you defend anything. The objection is rarely about the number itself. It usually signals uncertainty about market conditions, affordability, or the value of working with an agent, and one calm question tells you which one you are dealing with.',
   whyTheyTitle: 'Why Prospects Say "The Price Is Too High"',
   whyTheySayThis:
-    'Price objections are usually about more than the number. When a prospect says the price is too high, they are often expressing uncertainty about whether now is the right time to act, whether the market supports the price, or whether they can comfortably afford the next step. The surface objection is about money, but the real concern is usually risk.\n\nSome prospects have done their own research online and are comparing numbers without full context. Others are testing you to see if you will fold or if you actually understand the market. Knowing how to handle the price objection in real estate starts with recognizing that your job is not to defend a number but to understand what is driving their concern and help them see the full picture.',
+    'Price objections are usually about more than the number. When a prospect says the price is too high, they are often expressing uncertainty about whether now is the right time to act, whether the market supports the price, or whether they can comfortably afford the next step. The surface objection is about money, but the real concern is usually risk.\n\nSome prospects have done their own research online and are comparing numbers without full context. Others are testing you to see if you will fold or if you actually understand the market. Your job is not to defend a number but to understand what is driving their concern and help them see the full picture.',
   responses: {
     safe: {
       label: 'The Safe Response',
@@ -78,8 +78,8 @@ export const priceTooHigh: ObjectionEntry = {
     },
   ],
   relatedBlogPost: {
-    title: 'Real Estate Negotiation Scripts: Price, Commission and Terms',
-    href: '/blog/real-estate-negotiation-scripts',
+    title: 'The "Your Price Is Too High" Objection: Holding Your Listing Price',
+    href: '/blog/price-too-high-objection/',
   },
   relatedFeature: {
     title: 'Real-Time Market Data',

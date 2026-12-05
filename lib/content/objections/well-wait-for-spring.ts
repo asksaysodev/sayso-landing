@@ -2,18 +2,18 @@ import type { ObjectionEntry } from './types';
 
 export const wellWaitForSpring: ObjectionEntry = {
   slug: 'well-wait-for-spring',
-  updatedAt: '2026-11-07',
+  updatedAt: '2026-12-05',
   keyword: 'how to handle timing objection real estate',
   seoTitle: 'How to Handle the Timing Objection in Real Estate',
   seoDescription:
-    'Learn how to handle the timing objection in real estate with 3 proven scripts. Keep the conversation alive when a prospect says they want to wait for spring.',
+    'When a prospect says they will wait for spring, ask whether spring is when they want to move or when they want to start looking. Three scripts that keep the conversation open without pressure.',
   h1: 'How to Handle the Timing Objection in Real Estate',
   objectionQuote: "We'll wait for spring.",
   openingParagraph:
-    'Knowing how to handle the timing objection in real estate starts with understanding that "we\'ll wait for spring" is rarely a firm decision. It is usually a default answer from a prospect who has not thought through what waiting actually costs. Here is how to respond in a way that keeps the conversation open without applying pressure.',
+    'When a prospect says "we\'ll wait for spring," ask whether spring is when they want to move or when they want to start exploring options. The answer is rarely a firm decision. It is usually a default from a prospect who has not thought through what waiting costs, and the question keeps the conversation open without applying pressure.',
   whyTheyTitle: 'Why Prospects Say "We\'ll Wait for Spring"',
   whyTheySayThis:
-    'When a prospect says they will wait for spring, they are usually defaulting to conventional wisdom rather than making a calculated decision. Most people assume spring is the best time to buy or sell because that is what they have always heard. It feels safe, and it gives them a reason to delay without having to explain why they are really hesitant.\n\nIn many cases, the real reason has nothing to do with the season. The prospect may feel unprepared financially, unsure about their next move, or overwhelmed by the process. Timing becomes a convenient shield because it sounds reasonable and is hard to argue against.\n\nUnderstanding how to handle the timing objection in real estate means recognizing that the prospect is often closer to acting than they realize. They just need someone to help them see what waiting actually looks like compared to starting the process now.',
+    'When a prospect says they will wait for spring, they are usually defaulting to conventional wisdom rather than making a calculated decision. Most people assume spring is the best time to buy or sell because that is what they have always heard. It feels safe, and it gives them a reason to delay without having to explain why they are really hesitant.\n\nIn many cases, the real reason has nothing to do with the season. The prospect may feel unprepared financially, unsure about their next move, or overwhelmed by the process. Timing becomes a convenient shield because it sounds reasonable and is hard to argue against.\n\nThe prospect is often closer to acting than they realize. They just need someone to help them see what waiting actually looks like compared to starting the process now.',
   responses: {
     safe: {
       label: 'The Safe Response',
@@ -77,8 +77,8 @@ export const wellWaitForSpring: ObjectionEntry = {
     },
   ],
   relatedBlogPost: {
-    title: 'The "I Need to Think About It" Objection',
-    href: '/blog/think-about-it-objection',
+    title: 'The "We\'ll Wait Until Spring" Objection: Making the Case for Listing Now',
+    href: '/blog/wait-until-spring-objection/',
   },
   relatedFeature: {
     title: 'Real-Time Market Data',
