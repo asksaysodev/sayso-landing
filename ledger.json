@@ -14,11 +14,11 @@
       "at": "2026-11-26T18:00:51.025Z"
     },
     "sayso-map": {
-      "sha": "2d3b268d76cdfba616b751854e6f0a6d0ae2d831",
+      "sha": "4f82c1a4d01c273d4d6733af3274de5c6293862c",
       "status": "published",
-      "at": "2026-12-05T03:57:07.558Z",
-      "pr": 274,
-      "release": 275
+      "at": "2026-12-05T16:49:36.402Z",
+      "pr": 276,
+      "release": 277
     },
     "sayso-composer": {
       "sha": "bac2d60c4f30535a7a663ae9992e9fc1a65d7640",
