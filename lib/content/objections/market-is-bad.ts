@@ -2,18 +2,18 @@ import type { ObjectionEntry } from './types';
 
 export const marketIsBad: ObjectionEntry = {
   slug: 'market-is-bad',
-  updatedAt: '2026-06-13',
+  updatedAt: '2026-12-05',
   keyword: 'how to handle market objection real estate',
   seoTitle: 'How to Handle Market Objections in Real Estate',
   seoDescription:
-    'Learn how to handle market objection real estate calls with 3 proven scripts. Turn "the market is bad" into a real conversation and book more appointments.',
+    'When a prospect says the market is bad, ask what specifically concerns them: prices, rates, or the general uncertainty. Three scripts that turn a headline into a conversation about their area.',
   h1: 'How to Handle "The Market Is Bad" in Real Estate',
   objectionQuote: 'The market is bad right now.',
   openingParagraph:
-    'Knowing how to handle a market objection in real estate starts with understanding that "the market is bad" is almost never based on actual data. It is a fear-based response from a prospect who is unsure whether now is the right time to act. Here is how to reframe the conversation and keep it moving forward.',
+    'When a prospect says "the market is bad," ask what specifically concerns them: prices, rates, or the general uncertainty. The objection is almost never based on data for their area. It is a fear-based response from a prospect who is unsure whether now is the right time to act, and a specific concern is something you can answer.',
   whyTheyTitle: 'Why Prospects Say "The Market Is Bad"',
   whyTheySayThis:
-    'When a prospect says the market is bad, they are usually expressing fear, not sharing an analysis. Most people form their opinion from headlines, conversations with friends, or a general feeling that things are uncertain. They have rarely looked at actual data for their specific area or price range.\n\nUnderneath the surface, the real concern is usually about risk. They are afraid of buying at the wrong time, selling for less than they could, or making a move they will regret. Knowing how to handle market objections in real estate means recognizing that your job is not to argue about conditions. It is to help the prospect see what is actually happening in their situation so they can make an informed decision.',
+    'When a prospect says the market is bad, they are usually expressing fear, not sharing an analysis. Most people form their opinion from headlines, conversations with friends, or a general feeling that things are uncertain. They have rarely looked at actual data for their specific area or price range.\n\nUnderneath the surface, the real concern is usually about risk. They are afraid of buying at the wrong time, selling for less than they could, or making a move they will regret. Your job is not to argue about conditions. It is to help the prospect see what is actually happening in their situation so they can make an informed decision.',
   responses: {
     safe: {
       label: 'The Safe Response',
@@ -77,8 +77,8 @@ export const marketIsBad: ObjectionEntry = {
     },
   ],
   relatedBlogPost: {
-    title: 'Real Estate Cold Call Scripts: The Complete Guide',
-    href: '/blog/real-estate-cold-calling-guide',
+    title: 'The "The Market Is Too Uncertain" Objection: A Script for Hesitant Sellers',
+    href: '/blog/market-uncertain-objection/',
   },
   relatedFeature: {
     title: 'Real-Time Market Data',

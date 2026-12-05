@@ -21,7 +21,6 @@ export const revalidate = 3600;
 const EXCLUDED_PATHS = new Set([
   '/privacy',
   '/terms',
-  '/case-studies', // noindex: hub has a single study; the study itself is listed via getAllCaseStudyEntries
   '/founderpricing', // noindex: time-limited promo overlapping /pricing/
   '/request-demo', // noindex: duplicates the /demo/ booking page
 ]);
@@ -55,6 +54,10 @@ const STATIC_PAGE_UPDATED_AT: Record<string, string> = {
   '/faq': '2026-11-25',
   '/security': '2026-10-04',
   '/contact': '2026-06-14',
+  '/agent': '2026-12-05',
+  '/broker': '2026-12-05',
+  '/sales-leader': '2026-12-05',
+  '/case-studies': '2026-12-05',
   '/referral': '2026-10-04',
   '/affiliate': '2026-10-04',
 };
@@ -103,8 +106,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Static pages: everything registered in the nav (including the script book,
   // a featured Resources link), plus homepage, demo and download.
   const navHrefs = getAllNavHrefs();
-  // The author page is linked only from blog bylines, so it is listed here, not in the nav.
-  const allStaticPaths = new Set(['/', '/demo', '/download', '/author/kuvaal-patel', ...navHrefs]);
+  // The author page is linked only from blog bylines, and the persona landing pages
+  // (/agent, /broker, /sales-leader) are not in the nav, so they are listed here.
+  const allStaticPaths = new Set([
+    '/',
+    '/demo',
+    '/download',
+    '/author/kuvaal-patel',
+    '/agent',
+    '/broker',
+    '/sales-leader',
+    ...navHrefs,
+  ]);
 
   // Skip excluded paths and the child pages the content loaders already list
   // (persona and product pages are registered in the nav too).

@@ -2,15 +2,15 @@ import type { ObjectionEntry } from './types';
 
 export const howMuchIsYourCommission: ObjectionEntry = {
   slug: 'how-much-is-your-commission',
-  updatedAt: '2026-06-13',
+  updatedAt: '2026-12-05',
   keyword: 'how to handle commission question real estate',
   seoTitle: 'How to Handle the Commission Question in Real Estate',
   seoDescription:
-    'Learn how to handle the commission question in real estate with 3 proven scripts. Redirect the conversation from price to value and book more appointments.',
+    'When a prospect asks about your commission, call it a fair question, promise to walk through it, and first ask what matters most to them in an agent. Three scripts and the mistakes to avoid.',
   h1: 'How to Handle the Commission Question in Real Estate',
   objectionQuote: 'How much is your commission?',
   openingParagraph:
-    'Knowing how to handle the commission question in real estate is about redirecting the conversation from price to the value you bring. When a prospect asks about your fee, they are not saying no. They are trying to figure out if you are worth it, and that is your opportunity to show them.',
+    'When a prospect asks "how much is your commission?", call it a fair question, promise to walk through it, and first ask what matters most to them in an agent. They are not saying no. They are trying to figure out if you are worth it, and their answer tells you which part of your value to show them.',
   whyTheyTitle: 'Why Prospects Ask "How Much Is Your Commission?"',
   whyTheySayThis:
     'When a prospect asks about your commission, it usually means they are evaluating you, not dismissing you. They are comparing you to other agents, to discount brokerages, or to the idea of handling it themselves. The question feels confrontational, but it is actually a sign of interest.\n\nSometimes the question comes from sticker shock after hearing a number from a friend or seeing something online. Other times, they are testing whether you will fold under pressure. How you handle the commission question in real estate tells them a lot about how you will negotiate on their behalf.',
@@ -77,8 +77,8 @@ export const howMuchIsYourCommission: ObjectionEntry = {
     },
   ],
   relatedBlogPost: {
-    title: 'Real Estate Negotiation Scripts: Price, Commission and Terms',
-    href: '/blog/real-estate-negotiation-scripts',
+    title: 'The "Your Commission Is Too High" Objection: How to Defend Your Fee',
+    href: '/blog/commission-too-high-objection/',
   },
   relatedFeature: {
     title: 'Real-Time Guidance',
