@@ -28,11 +28,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "eb975a30cb8623024a9f60d62abbd9daeb82830e",
+      "sha": "55fb38d65100a98fe2f339fae552e8cf2af61973",
       "status": "skipped",
-      "at": "2026-12-04T15:25:50.984Z",
+      "at": "2026-12-07T14:12:09.881Z",
       "note": "No interface files changed in this release.",
-      "plain": "after-call appointment list, smarter call tips, and error tracking fixes"
+      "plain": "shorter spoken questions and behind the scenes fixes"
     }
   }
 }
