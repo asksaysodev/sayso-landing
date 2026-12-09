@@ -7,7 +7,7 @@ export function PrivacyPolicyPage() {
       <PageHeader
         standalone
         title="Privacy Policy"
-        intro={<p className="text-sm text-[#1D4871]/50">Last updated: November 19, 2026</p>}
+        intro={<p className="text-sm text-[#1D4871]/50">Last updated: December 8, 2026</p>}
       />
       <div className="max-w-[760px] mx-auto px-6 pb-16 md:pb-24">
         <div className="border-t border-[#1D4871]/10" />
@@ -116,7 +116,7 @@ export function PrivacyPolicyPage() {
             </li>
             <li>
               <span className="font-semibold text-[#1D4871]">Visitor Identification:</span> We use
-              Vector and Leadsy, visitor identification services that may associate your visit with
+              Vector, Leadsy and Spotlight Pixel, visitor identification services that may associate your visit with
               business contact information, such as a name, company, or business email, to help us
               understand who is interested in Sayso. They load only if you allow advertising and
               visitor identification, and you can turn them off at any time through{' '}
@@ -465,6 +465,11 @@ export function PrivacyPolicyPage() {
                   <td className="py-2.5">Website visit data, only if you allow advertising</td>
                 </tr>
                 <tr className="border-t border-[#1D4871]/10 align-top">
+                  <td className="py-2.5 pr-4 font-semibold text-[#1D4871]">Spotlight Pixel</td>
+                  <td className="py-2.5 pr-4">Visitor identification</td>
+                  <td className="py-2.5">Website visit data, only if you allow advertising</td>
+                </tr>
+                <tr className="border-t border-[#1D4871]/10 align-top">
                   <td className="py-2.5 pr-4 font-semibold text-[#1D4871]">Calendly</td>
                   <td className="py-2.5 pr-4">Demo scheduling</td>
                   <td className="py-2.5">Name, email and booking details</td>
@@ -520,7 +525,7 @@ export function PrivacyPolicyPage() {
             personal information, you can opt out at any time through{' '}
             <PrivacyChoicesLink className="text-[#2367EE] hover:underline" />, which is also linked in the footer of every page.
             Turning off advertising and visitor identification there stops the Meta pixel, Vector,
-            Leadsy and beehiiv attribution for your browser. You can also email your request to{' '}
+            Leadsy, Spotlight Pixel and beehiiv attribution for your browser. You can also email your request to{' '}
             <a href="mailto:support@asksayso.com" className="text-[#2367EE] hover:underline">
               support@asksayso.com
             </a>{' '}
