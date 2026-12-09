@@ -4,7 +4,7 @@ seoTitle: Sayso Mac permissions on but not working
 description: If System Settings shows Sayso's permissions turned on but Sayso keeps asking, you likely have two copies of the app or stale permissions from an older version.
 group: troubleshooting
 order: 70
-updated: 2026-11-23
+updated: 2026-12-09
 keywords: [permissions missing, permissions on but not working, keeps asking for permissions, two copies, sayso 2, keep both, tccutil, reset permissions, screen recording not working, mac]
 ---
 
@@ -20,7 +20,7 @@ The most common cause is two copies of Sayso, for example "Sayso" and "Sayso 2",
 4. Install Sayso again. When asked, choose <Ui>Replace</Ui>, never <Ui>Keep Both</Ui>. See [Install Sayso on a Mac](/help/desktop-app/install-on-mac/).
 5. Open Sayso and allow both permissions again.
 
-<Screenshot src="/help/desktop-app/mac-permissions-1.webp" alt="The Sayso Permissions screen" width={520} />
+<Screenshot src="/help/desktop-app/mac-permissions-1.webp" alt="The Sayso Grant permissions screen with Microphone and System Audio" width={520} />
 
 ## Fix 2: Clear the old permissions
 
@@ -29,7 +29,7 @@ If you had Sayso installed before June 2026, the old version's permissions can g
 1. Open <Ui>System Settings</Ui> > <Ui>Privacy & Security</Ui> > <Ui>Screen & System Audio Recording</Ui> (or <Ui>Screen Recording</Ui>).
 2. Select Sayso and click the minus (<Ui>-</Ui>) button to remove it, or turn it off. Click <Ui>Quit</Ui> if asked.
 3. Do the same under <Ui>Microphone</Ui>.
-4. Open Sayso again. It asks for both permissions; allow them and click <Ui>Quit and Reopen →</Ui>.
+4. Open Sayso again and allow both permissions. On macOS 14.4 or later, click <Ui>Launch Coach</Ui>. On older macOS, click <Ui>Quit and Reopen →</Ui>.
 
 <Callout type="note" title="Comfortable with Terminal?">
 You can clear both at once. Quit Sayso, open Terminal and run these two lines, then open Sayso and allow both permissions:
