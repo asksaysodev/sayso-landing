@@ -7,7 +7,7 @@
  *
  * Categories:
  * - analytics: GA4 (through GTM, Google Consent Mode v2 advanced)
- * - advertising: Meta pixel, Vector, Leadsy and beehiiv attribution (loaded
+ * - advertising: Meta pixel, Vector, Leadsy, Spotlight Pixel and beehiiv attribution (loaded
  *   only after consent)
  *
  * Global Privacy Control: when the browser sends GPC, advertising is off unless
