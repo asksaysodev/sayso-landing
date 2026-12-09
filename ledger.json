@@ -9,9 +9,11 @@
       "plain": "sign in and sign out bug fixes"
     },
     "sayso-desktop-app": {
-      "sha": "1a8727669a1dfff6da9039b38dbb0b6f34cc809c",
-      "status": "baseline",
-      "at": "2026-11-26T18:00:51.025Z"
+      "sha": "3dd98fe416e554b393ec623dd2bae33b5d7b3534",
+      "status": "published",
+      "at": "2026-12-09T20:57:19.008Z",
+      "pr": 288,
+      "release": 289
     },
     "sayso-map": {
       "sha": "4f82c1a4d01c273d4d6733af3274de5c6293862c",
