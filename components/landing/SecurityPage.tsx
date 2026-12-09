@@ -193,10 +193,11 @@ export function SecurityPage() {
             Questions?
           </h2>
           <p className="text-base text-[#1D4871]/80 leading-relaxed">
-            If you have any questions about security, contact:{' '}
-            <a href="mailto:support@asksayso.com" className="text-[#2367EE] hover:underline">
-              support@asksayso.com
+            For security questions or to report a vulnerability, email{' '}
+            <a href="mailto:security@asksayso.com" className="text-[#2367EE] hover:underline">
+              security@asksayso.com
             </a>
+            .
           </p>
         </section>
 
