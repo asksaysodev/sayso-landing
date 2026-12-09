@@ -1,25 +1,37 @@
 ---
 title: Allow microphone and screen and system audio on Mac
 seoTitle: Sayso Mac permissions setup
-description: Sayso needs two permissions on a Mac, one for your voice and one for the lead's. Turn on both, then click Quit and Reopen.
+description: Sayso needs two permissions on a Mac, one for your voice and one for the lead's. On macOS 14.4 or later the second one is System Audio and no restart is needed.
 group: install
 order: 50
-updated: 2026-11-23
-keywords: [permissions, microphone, screen recording, screen and system audio recording, privacy and security, quit and reopen, mac, allow, don't allow, system settings]
+updated: 2026-12-09
+keywords: [permissions, microphone, system audio, screen recording, screen and system audio recording, system audio recording only, privacy and security, quit and reopen, mac, allow, don't allow, system settings, improved audio capture]
 ---
 
-The first time you sign in on a Mac, Sayso shows a <Ui>Permissions</Ui> screen with two items. Sayso needs both to coach you:
+The first time you sign in on a Mac, Sayso shows a <Ui>Grant permissions</Ui> screen with two items. Sayso needs both to coach you:
 
 | Permission | Why Sayso needs it |
 |---|---|
 | <Ui>Microphone</Ui> | To capture your side of the conversation during calls |
-| <Ui>Screen & System Audio</Ui> | To capture audio from your leads during conversations |
+| <Ui>System Audio</Ui> (macOS 14.4 or later) or <Ui>Screen & System Audio</Ui> (older macOS) | To capture audio from your leads during conversations |
 
 Sayso only captures audio during active calls. It does not record or save your screen. See [Why Sayso needs these permissions](/help/support/why-permissions/).
 
-<Screenshot src="/help/desktop-app/mac-permissions-1.webp" alt="The Sayso Permissions screen on Mac with Microphone and Screen and System Audio rows" caption="The Permissions screen on a Mac." />
+<Screenshot src="/help/desktop-app/mac-permissions-1.webp" alt="The Sayso Grant permissions screen on Mac with Microphone and System Audio rows and the Allow Microphone button" caption="The Grant permissions screen on macOS 14.4 or later." />
 
 ## Turn on both permissions
+
+<Tabs>
+<Tab label="macOS 14.4 or later">
+
+1. Click <Ui>Allow Microphone</Ui>. When macOS asks, click <Ui>Allow</Ui>. The Microphone row turns green.
+2. Click <Ui>Allow System Audio</Ui>. When macOS asks, click <Ui>Allow</Ui>.
+3. Sayso shows <Ui>Permissions granted</Ui>. Click <Ui>Launch Coach</Ui>.
+
+No restart is needed. The first time, Sayso may show its welcome tour before the Coach widget.
+
+</Tab>
+<Tab label="Older macOS">
 
 1. Click <Ui>Allow Microphone</Ui>. When macOS asks, click <Ui>Allow</Ui>. The Microphone row turns green.
 2. Click <Ui>Open System Settings</Ui>. macOS shows its own screen recording prompt. Click its <Ui>Open System Settings</Ui> button.
@@ -29,9 +41,21 @@ Sayso only captures audio during active calls. It does not record or save your s
 
 Sayso restarts. If both permissions are on, Sayso opens in the menu bar.
 
-<Callout type="note" title="Why Sayso has to restart">
-macOS only applies the screen and system audio permission when an app starts. Sayso can't see it until it reopens, which is why the last step is <Ui>Quit and Reopen</Ui>. If the permission was not turned on, Sayso shows the Permissions screen again after it reopens.
-</Callout>
+macOS only applies this permission when an app starts, which is why the last step is <Ui>Quit and Reopen</Ui>. If the permission was not turned on, Sayso shows the Permissions screen again after it reopens.
+
+</Tab>
+</Tabs>
+
+## Already using Sayso on macOS 14.4 or later
+
+After the update, Sayso shows <Ui>We’ve improved audio capture for more reliable prompting</Ui> once, with a <Ui>System Audio</Ui> row marked <Ui>New</Ui>.
+
+<Screenshot src="/help/desktop-app/mac-permissions-2.webp" alt="The Sayso screen titled We've improved audio capture for more reliable prompting, with a System Audio row marked New and the Allow System Audio button" width={520} />
+
+1. Click <Ui>Allow System Audio</Ui>. When macOS asks, click <Ui>Allow</Ui>.
+2. Sayso shows <Ui>Permissions have been updated</Ui>. Click <Ui>Done</Ui>.
+
+If you click <Ui>Don't Allow</Ui>, Sayso shows <Ui>Permissions denied.</Ui> Click <Ui>Done</Ui>. Sayso keeps coaching your calls, and you can turn on System Audio later in System Settings.
 
 ## If you clicked "Don't Allow"
 
@@ -40,9 +64,15 @@ macOS won't ask a second time. Turn the permission on yourself:
 1. Open the Apple menu, then <Ui>System Settings</Ui>.
 2. Click <Ui>Privacy & Security</Ui>.
 3. Open <Ui>Microphone</Ui> and turn on <Ui>Sayso</Ui>.
-4. Open <Ui>Screen & System Audio Recording</Ui> (or <Ui>Screen Recording</Ui>) and turn on <Ui>Sayso</Ui>.
-5. Quit Sayso from the menu bar and open it again.
+4. Open <Ui>Screen & System Audio Recording</Ui> (or <Ui>Screen Recording</Ui>).
+   - On macOS 14.4 or later, turn on <Ui>Sayso</Ui> under <Ui>System Audio Recording Only</Ui>. If macOS offers to quit and reopen Sayso, choose <Ui>Later</Ui>. No restart is needed.
+   - On older macOS, turn on <Ui>Sayso</Ui>, then quit Sayso from the menu bar and open it again.
 
 ## Sayso keeps asking even though both are on
 
 This usually means there are two copies of Sayso, or permissions from an older version are stuck. See [Permissions look on but Sayso says they are missing](/help/desktop-app/permissions-missing-on-mac/).
+
+## Related
+
+- [Why Sayso needs these permissions](/help/support/why-permissions/)
+- [Install Sayso on a Mac](/help/desktop-app/install-on-mac/)

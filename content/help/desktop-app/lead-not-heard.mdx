@@ -4,7 +4,7 @@ seoTitle: Sayso can't hear the other person on the call
 description: Sayso hears the lead through your computer's audio. If only your side comes through, the call isn't playing through your computer or a Mac permission is missing.
 group: troubleshooting
 order: 20
-updated: 2026-11-25
+updated: 2026-12-09
 keywords: [can't hear lead, prospect not heard, other side, system audio, screen recording, one side, cell phone, mobile, dialer setting, output device]
 ---
 
@@ -20,7 +20,7 @@ If the call rings on your cell phone, Sayso can't hear it.
 
 See [Set up your dialer for Sayso](/help/agents/set-up-your-dialer/).
 
-<Screenshot src="/help/desktop-app/mac-permissions-1.webp" alt="The Sayso Permissions screen with Screen and System Audio" width={520} />
+<Screenshot src="/help/desktop-app/mac-permissions-1.webp" alt="The Sayso Grant permissions screen with Microphone and System Audio" width={520} />
 
 ## 2. Play the call through your default speakers or headphones
 
@@ -39,14 +39,14 @@ Right-click the speaker icon in the taskbar, click <Ui>Sound settings</Ui>, and 
 </Tab>
 </Tabs>
 
-## 3. On a Mac, check the screen and system audio permission
+## 3. On a Mac, check the system audio permission
 
 This permission is how Sayso hears the lead on a Mac. Sayso only uses the audio and never records your screen.
 
 1. Open <Ui>System Settings</Ui> > <Ui>Privacy & Security</Ui>.
 2. Open <Ui>Screen & System Audio Recording</Ui> (or <Ui>Screen Recording</Ui>).
-3. Turn on <Ui>Sayso</Ui>.
-4. If you just turned it on, quit Sayso and open it again. macOS only applies this permission when an app starts.
+3. On macOS 14.4 or later, turn on <Ui>Sayso</Ui> under <Ui>System Audio Recording Only</Ui>. If macOS offers to quit and reopen Sayso, choose <Ui>Later</Ui>.
+4. On older macOS, turn on <Ui>Sayso</Ui>, then quit Sayso and open it again. macOS only applies this permission when an app starts.
 
 Permission on but still nothing? See [Permissions look on but Sayso says they are missing](/help/desktop-app/permissions-missing-on-mac/).
 
