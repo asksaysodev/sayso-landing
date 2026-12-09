@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * Meta pixel, Vector, Leadsy and beehiiv attribution: advertising and visitor
+ * Meta pixel, Vector, Leadsy, Spotlight Pixel and beehiiv attribution: advertising and visitor
  * identification tags. beehiiv's attribution.js sets an attribution_data cookie
  * (campaign source and referrer) for newsletter signups, so it waits for
  * consent too.
@@ -46,6 +46,11 @@ fbq('track', 'PageView');`,
           !function(e,r){try{if(e.vector)return void console.log("Vector snippet included more than once.");var t={};t.q=t.q||[];for(var o=["load","identify","on"],n=function(e){return function(){var r=Array.prototype.slice.call(arguments);t.q.push([e,r])}},c=0;c<o.length;c++){var a=o[c];t[a]=n(a)}if(e.vector=t,!t.loaded){var i=r.createElement("script");i.type="text/javascript",i.async=!0,i.src="https://cdn.vector.co/pixel.js";var l=r.getElementsByTagName("script")[0];l.parentNode.insertBefore(i,l),t.loaded=!0}}catch(e){console.error("Error loading Vector:",e)}}(window,document);
           vector.load("80c5a758-0d80-4bfc-a31f-ca301c7405b8");
         `}</Script>
+      <Script
+        id="spotlight-pixel"
+        src="https://app.spotlightpixel.com/p/96336c3be1b226f7.js"
+        strategy="lazyOnload"
+      />
       <Script
         id="beehiiv-attribution"
         src="https://subscribe-forms.beehiiv.com/attribution.js"
