@@ -1,9 +1,9 @@
 ---
 title: Why Sayso needs these permissions
-description: On a Mac, Sayso asks for Microphone and Screen & System Audio so it can hear both sides of your call. On Windows it only needs the microphone.
+description: On a Mac, Sayso asks for Microphone and System Audio (Screen & System Audio on older macOS) so it can hear both sides of your call. On Windows it only needs the microphone.
 group: privacy
 order: 20
-updated: 2026-12-02
+updated: 2026-12-09
 keywords: [automatic call detection, permissions, microphone, screen recording, system audio, privacy and security, allow, don't allow]
 ---
 
@@ -11,18 +11,20 @@ Sayso coaches you by listening to the conversation. To hear both sides, it needs
 
 ## On a Mac
 
-The first time you open Sayso, the <Ui>Permissions</Ui> screen asks for two things:
+The first time you open Sayso, the <Ui>Grant permissions</Ui> screen asks for two things:
 
 | Permission | What it is for |
 |---|---|
 | <Ui>Microphone</Ui> | To hear your side of the conversation |
-| <Ui>Screen & System Audio</Ui> | To hear the lead through your computer's audio |
+| <Ui>System Audio</Ui> (macOS 14.4 or later) or <Ui>Screen & System Audio</Ui> (older macOS) | To hear the lead through your computer's audio |
 
-<Screenshot src="/help/support/why-permissions-1.webp" alt="The Sayso Permissions screen on Mac listing Microphone and Screen & System Audio" caption="The Permissions screen on a Mac." />
+<Screenshot src="/help/support/why-permissions-1.webp" alt="The Sayso Grant permissions screen on Mac listing Microphone and System Audio" caption="The Grant permissions screen on macOS 14.4 or later." />
 
-macOS groups system audio with screen recording, so the second permission is listed under **Screen Recording** in System Settings. Sayso only uses the audio. Nothing on your screen is captured or saved.
+On macOS 14.4 or later, the second permission only covers audio. In System Settings it's listed under <Ui>Screen & System Audio Recording</Ui> > <Ui>System Audio Recording Only</Ui>. No restart is needed after you allow it.
 
-Without both permissions, Sayso hears only half the call and prompts will not work. After you allow Screen & System Audio, macOS needs Sayso to restart, which is why the button says <Ui>Quit and Reopen →</Ui>.
+On older macOS, system audio is grouped with screen recording, so the second permission is listed under **Screen Recording** in System Settings. Sayso only uses the audio. Nothing on your screen is captured or saved. macOS needs Sayso to restart after you allow it, which is why the button says <Ui>Quit and Reopen →</Ui>.
+
+Without both permissions, Sayso hears only half the call and prompts will not work.
 
 For the full steps, see [Allow microphone and screen & system audio on Mac](/help/desktop-app/mac-permissions/).
 
@@ -47,8 +49,7 @@ Audio is never saved. A written transcript of each coached conversation is saved
 
 1. Open **System Settings**, then **Privacy & Security**.
 2. Open **Microphone** and turn on **Sayso**.
-3. Open **Screen Recording** and turn on **Sayso**.
-4. Quit Sayso and open it again.
+3. Open **Screen & System Audio Recording** (or **Screen Recording**). On macOS 14.4 or later, turn on **Sayso** under **System Audio Recording Only**. On older macOS, turn on **Sayso**, then quit Sayso and open it again.
 
 If the switches are on but Sayso still says a permission is missing, you may have two copies of Sayso installed. See [Install Sayso on Mac](/help/desktop-app/install-on-mac/).
 
