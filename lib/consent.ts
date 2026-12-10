@@ -7,7 +7,7 @@
  *
  * Categories:
  * - analytics: GA4 (through GTM, Google Consent Mode v2 advanced)
- * - advertising: Meta pixel, Vector, Leadsy, Spotlight Pixel and beehiiv attribution (loaded
+ * - advertising: Meta pixel, Vector, Leadsy and beehiiv attribution, plus Spotlight Pixel in GTM (ad_storage) (loaded
  *   only after consent)
  *
  * Global Privacy Control: when the browser sends GPC, advertising is off unless
@@ -152,6 +152,10 @@ export function saveConsent(choice: { analytics: boolean; advertising: boolean }
   if (consentCookieDomain()) deleteHostOnlyConsentCookie();
   writeConsentCookie(encodeURIComponent(encode(full)));
   pushConsentUpdate(full);
+  // GTM event so consent-gated tags (Spotlight Pixel) can fire on the page where
+  // the visitor accepts; a Page View trigger has already passed by then.
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'consent_update' });
   window.dispatchEvent(new CustomEvent<ConsentChoice>(CONSENT_CHANGE_EVENT, { detail: full }));
   return full;
 }
