@@ -160,7 +160,7 @@ export default function RootLayout({
           previews and localhost stay out of the live GA4 property. Google Consent
           Mode v2 (advanced): consent defaults to denied, and a stored choice is
           applied as an update, before the GTM snippet runs (lib/consent.ts).
-          Meta, Vector, Leadsy and Spotlight Pixel load from ConsentManager after Advertising consent. */}
+          Meta, Vector and Leadsy load from ConsentManager (Spotlight Pixel from GTM, gated on ad_storage) after Advertising consent. */}
       {gtmId && (
         <Script
           id="gtm-script"
