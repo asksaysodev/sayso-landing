@@ -8,7 +8,7 @@ import { siteUrl } from '@/lib/config';
 export const metadata: Metadata = {
   title: 'Early Access Pricing',
   description:
-    'One price for your whole team, all Sayso products included for every agent. Lock in lifetime Early Access Pricing before public launch.',
+    'One price for your whole team, every Sayso product included for every agent, plus Real Play and Bailey Coach when they launch. Lock in lifetime Early Access Pricing before public launch.',
   alternates: {
     canonical: `${siteUrl}/founderpricing/`,
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Early Access Pricing | Sayso',
     description:
-      'One price for your whole team, all Sayso products included for every agent. Lock in lifetime Early Access Pricing before public launch.',
+      'One price for your whole team, every Sayso product included for every agent, plus Real Play and Bailey Coach when they launch. Lock in lifetime Early Access Pricing before public launch.',
     url: `${siteUrl}/founderpricing/`,
     type: 'website',
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     title: 'Early Access Pricing | Sayso',
     description:
-      'One price for your whole team, all Sayso products included for every agent. Lock in lifetime Early Access Pricing before public launch.',
+      'One price for your whole team, every Sayso product included for every agent, plus Real Play and Bailey Coach when they launch. Lock in lifetime Early Access Pricing before public launch.',
     images: ['/images/og-default.png'],
   },
 };
