@@ -4,8 +4,8 @@ seoTitle: Sayso desktop app settings explained
 description: Every setting in the Sayso desktop app, what it does, its default, and where to find it.
 group: settings
 order: 10
-updated: 2026-11-23
-keywords: [settings, preferences, gear, general, cue, pulse, playbooks, accessibility, software update, search settings, defaults]
+updated: 2026-12-11
+keywords: [settings, preferences, gear, general, cue, pulse, playbooks, audio, echo cancellation, accessibility, software update, search settings, defaults]
 ---
 
 ## Open Settings
@@ -21,7 +21,7 @@ Use the <Ui>Search</Ui> box at the top of Settings to jump to any setting by nam
 
 | Tab | Setting | What it does | Default |
 |---|---|---|---|
-| <Ui>General</Ui> | <Ui>Launch at Login</Ui> | Starts Sayso in the background when you sign in to your computer. [More](/help/desktop-app/launch-at-login/) | Disabled |
+| <Ui>General</Ui> | <Ui>Launch at Login</Ui> | Starts Sayso in the background when you sign in to your computer. [More](/help/desktop-app/launch-at-login/) | Enabled on new installs |
 | <Ui>General</Ui> | <Ui>Meeting detection</Ui> | Asks to launch Sayso when a call starts in your browser. [More](/help/desktop-app/meeting-detection/) | Enabled |
 | <Ui>General</Ui> | <Ui>Auto Stop</Ui> | Ends a session after the lead has been silent this long, 2 to 10 minutes. [More](/help/desktop-app/auto-stop/) | 5 min |
 | <Ui>Cue</Ui> | <Ui>Prompt Style</Ui> | <Ui>Full Insights</Ui> or <Ui>Condensed</Ui> prompts. [More](/help/desktop-app/prompt-style/) | Full Insights |
@@ -29,6 +29,7 @@ Use the <Ui>Search</Ui> box at the top of Settings to jump to any setting by nam
 | <Ui>Pulse</Ui> | <Ui>Visible in Coach</Ui> | Shows or hides the Zip Code field for [Pulse](/help/desktop-app/pulse/) market data. | Visible |
 | <Ui>Playbooks</Ui> | Upload, <Ui>Scripts</Ui> | Add, rename, star, reorder and delete playbooks. [More](/help/desktop-app/upload-playbooks/) | |
 | <Ui>Playbooks</Ui> | <Ui>Default Script</Ui> | Which playbook opens first: <Ui>Last Used</Ui> or <Ui>Favorite</Ui>. | Last Used |
+| <Ui>Audio</Ui> | <Ui>Echo cancellation</Ui> | Removes the other person's voice from your mic when you use speakers. [More](/help/desktop-app/echo-cancellation/) | Enabled |
 | <Ui>Accessibility</Ui> | <Ui>Font Size</Ui> | <Ui>Small</Ui>, <Ui>Medium</Ui> or <Ui>Large</Ui> text in the Coach widget and Playbooks. [More](/help/desktop-app/font-size/) | Small |
 | <Ui>Software Update</Ui> | | Shows your version and installs updates. [More](/help/desktop-app/update-sayso/) | |
 
@@ -48,6 +49,10 @@ The <Ui>Pulse</Ui> tab only appears if Pulse is included in your account.
 
 <Screenshot src="/help/desktop-app/desktop-settings-playbooks.webp" alt="Sayso Settings, Playbooks tab, with Default Script, the upload area and the Scripts list" />
 
+### Audio
+
+<Screenshot src="/help/desktop-app/desktop-settings-audio.webp" alt="Sayso Settings, Audio tab, with Echo cancellation set to Enabled" />
+
 ### Accessibility
 
 <Screenshot src="/help/desktop-app/desktop-settings-accessibility.webp" alt="Sayso Settings, Accessibility tab, with Font Size Small, Medium and Large" />
@@ -60,6 +65,6 @@ The <Ui>Pulse</Ui> tab only appears if Pulse is included in your account.
 
 Everything except <Ui>Launch at Login</Ui> is saved to your Sayso account, so it follows you to any computer you sign in on. <Ui>Launch at Login</Ui> is set separately on each computer.
 
-Changes to Cue, Pulse and Auto Stop apply to the next session you start.
+Changes to Cue, Pulse and Auto Stop apply to the next session you start. <Ui>Echo cancellation</Ui> also applies to a session in progress.
 
 Account settings like your name, password, two-factor authentication, CRM connections and billing live in the web app instead. See [Account Settings in the web app](/help/web-app/settings-overview/).
