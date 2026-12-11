@@ -139,50 +139,6 @@
   }
 }
 
-/* Custom range slider for the Founder Pricing calculator.
-   Track fill is injected via the --track CSS variable on the element. */
-.founder-pricing-slider {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 100%;
-  height: 40px;
-  background: transparent;
-  cursor: pointer;
-  outline: none;
-}
-.founder-pricing-slider::-webkit-slider-runnable-track {
-  height: 8px;
-  border-radius: 9999px;
-  background: var(--track, #E3E8EC);
-}
-.founder-pricing-slider::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: #fff;
-  border: 2px solid #2367EE;
-  box-shadow: 0 2px 8px -2px rgba(16, 35, 58, 0.35);
-  margin-top: -10px;
-}
-.founder-pricing-slider::-moz-range-track {
-  height: 8px;
-  border-radius: 9999px;
-  background: var(--track, #E3E8EC);
-}
-.founder-pricing-slider::-moz-range-thumb {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: #fff;
-  border: 2px solid #2367EE;
-  box-shadow: 0 2px 8px -2px rgba(16, 35, 58, 0.35);
-}
-.founder-pricing-slider:focus-visible::-webkit-slider-thumb {
-  box-shadow: 2px 2px 0 #1D4871, 0 0 0 4px rgba(35, 103, 238, 0.35);
-}
-
 /* Blog ScriptSheet: "Print this sheet" prints only the sheet, not the whole post. */
 @media print {
   /* Remove everything except the call sheet and the elements that contain it, so the

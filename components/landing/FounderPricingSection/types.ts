@@ -5,7 +5,6 @@ export type PricingTier = {
 
 export type FounderPricingConfig = {
   launchWindow: string;
-  callsPerHour: number;
   tiers: PricingTier[];
 };
 
@@ -13,19 +12,10 @@ export type IncludedProduct = {
   name: string;
   tag: string;
   description: string;
+  /** Launch label for products that are not live yet, e.g. "January 2027". */
+  launch?: string;
 };
 
-export type CaseStudyStat = {
-  value: string;
-  label: string;
-};
-
-export type CaseStudyCard = {
-  title: string;
-  body: string;
-  stats: CaseStudyStat[];
-  variant: 'light' | 'dark';
-};
 
 export type ComparisonColumn = {
   tag: string;
