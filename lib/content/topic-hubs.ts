@@ -42,6 +42,7 @@ const CLUSTER_HUBS: Record<string, TopicHubId> = {
   'conversation-skills': 'coaching',
   'appointment-setting': 'appointments',
   'follow-up': 'appointments',
+  'team-leadership': 'coaching',
 };
 
 /** Script posts that belong with practice and training, not the script library. */
