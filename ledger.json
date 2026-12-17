@@ -30,11 +30,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "d279b3da13eef8cc17c27b5fb2af184ea55e4870",
+      "sha": "866cff4cc2ec4bae5b1e99c4a15e03d9804d0088",
       "status": "skipped",
-      "at": "2026-12-16T14:24:29.382Z",
+      "at": "2026-12-17T14:56:47.733Z",
       "note": "No interface files changed in this release.",
-      "plain": "payment safety fixes and behind the scenes server work"
+      "plain": "faster call start, sign in fixes, and audio fixes"
     }
   }
 }
