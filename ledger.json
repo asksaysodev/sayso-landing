@@ -2,11 +2,11 @@
   "version": 1,
   "products": {
     "sayso-web-app": {
-      "sha": "de52895f49b6e8f864729b5cd3eeaef80cdbf45d",
+      "sha": "f91a13c5e835c00d1c3b6fe8dcf95e6ee02020b0",
       "status": "skipped",
-      "at": "2026-11-30T14:01:26.088Z",
-      "note": "This release fixes sign-in, two-factor, sign-out and live conversation bugs in the web app without changing any documented screen, label or step.",
-      "plain": "sign in and sign out bug fixes"
+      "at": "2026-12-17T14:56:29.437Z",
+      "note": "The web app's Help Center link now opens asksayso.com/help instead of the old Notion page; no article mentions the old link or needs changes.",
+      "plain": "help link now opens the new help pages"
     },
     "sayso-desktop-app": {
       "sha": "0419c27593c4c6dbe71ff0e2b222bd946755b6c0",
