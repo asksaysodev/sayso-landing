@@ -25,7 +25,7 @@ test('no-update message names the product and says what was merged', () => {
 });
 
 test('no-update message falls back to the original sentence without a summary', () => {
-  assert.equal(noUpdates('Emails', '').text, 'Re: Recent merge to production (Emails), no help center updates needed.');
+  assert.equal(noUpdates('Backend', '').text, 'Re: Recent merge to production (Backend), no help center updates needed.');
   assert.equal(noUpdates('', undefined).text, 'Re: Recent merge to production, no help center updates needed.');
 });
 
