@@ -18,7 +18,7 @@ export const PRODUCTS = {
     include: [/^src\/(?:app|components)\/(?!(?:.*\/)?api\/)/, /^public\//],
   },
   'sayso-backend': {
-    name: 'Emails',
+    name: 'Backend',
     include: [/^email_templates\//],
   },
 };
