@@ -58,8 +58,8 @@ const STATIC_PAGE_UPDATED_AT: Record<string, string> = {
   '/broker': '2026-12-05',
   '/sales-leader': '2026-12-05',
   '/case-studies': '2026-12-05',
-  '/referral': '2026-10-04',
-  '/affiliate': '2026-10-04',
+  '/referral': '2026-12-19',
+  '/affiliate': '2026-12-19',
 };
 
 /** Priority overrides by exact path. */

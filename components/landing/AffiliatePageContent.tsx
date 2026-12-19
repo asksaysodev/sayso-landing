@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { StepsList } from '@/components/landing/StepsList';
 import { PageHeader } from '@/components/pages/PageHeader';
 import { AffiliateApplyForm } from '@/components/landing/AffiliateApplyForm';
@@ -14,8 +15,8 @@ export function AffiliatePageContent() {
     <main className="bg-[#F4F4F5] min-h-screen">
       <PageHeader
         standalone
-        title="Become a Sayso Affiliate"
-        intro="Earn recurring commission by referring users to Sayso."
+        title="Become a Sayso affiliate"
+        intro="Earn recurring commission by referring agents to Sayso."
       />
       <div className="max-w-[760px] mx-auto px-6 pb-16 md:pb-24">
         <div className="border-t border-[#1D4871]/10" />
@@ -23,7 +24,14 @@ export function AffiliatePageContent() {
         {/* Intro */}
         <section className="mt-10 space-y-4">
           <p className="text-base text-[#1D4871]/80 leading-relaxed">
-            This program is designed for coaches, creators, and partners who introduce Sayso to their networks.
+            The affiliate program is for coaches, creators and partners who introduce Sayso to real estate agents.
+          </p>
+          <p className="text-base text-[#1D4871]/80 leading-relaxed">
+            If you already use Sayso, share your{' '}
+            <Link href="/referral/" className="underline hover:text-[#1D4871]">
+              referral link
+            </Link>{' '}
+            instead. The agent gets $25 off, and you get $25 in credit after they pay.
           </p>
         </section>
 
@@ -42,7 +50,7 @@ export function AffiliatePageContent() {
         {/* Apply */}
         <section className="mt-10 space-y-6">
           <h2 className="font-hero text-xl md:text-2xl font-extrabold tracking-[-0.02em] text-[#10233A]">
-            Ready to apply?
+            Apply
           </h2>
           <AffiliateApplyForm />
         </section>
