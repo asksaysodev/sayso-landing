@@ -79,21 +79,24 @@ export function loadCalendlyStyles(): void {
 const NO_PRELOAD_PATHS = ['/demo', '/request-demo', '/contact'];
 const PRELOAD_DELAY_MS = 3000;
 
-let preloaded: { overlay: HTMLDivElement; iframe: HTMLIFrameElement } | null = null;
-let preloadedUsed = false;
-let preloadedOpen = false;
+type Preloaded = { overlay: HTMLDivElement; iframe: HTMLIFrameElement; url: string; used: boolean; open: boolean };
+
+// Hidden popups, keyed by the exact booking URL they were built for: the demo
+// popup (built a few seconds after load) and at most one form popup (built
+// while a visitor fills in a form that opens Calendly on submit).
+const preloadedPopups = new Map<string, Preloaded>();
+let formPopupUrl: string | null = null;
 
 // Hidden with opacity 0 (not display:none or visibility:hidden) so the browser
 // keeps rendering the Calendly iframe in the background; both of those defer
 // Calendly's render until the popup is shown. pointer-events:none keeps the
 // invisible overlay from catching clicks.
-function setPreloadedVisible(visible: boolean): void {
-  if (!preloaded) return;
-  preloadedOpen = visible;
-  const { style } = preloaded.overlay;
+function setPreloadedVisible(p: Preloaded, visible: boolean): void {
+  p.open = visible;
+  const { style } = p.overlay;
   style.opacity = visible ? '' : '0';
   style.pointerEvents = visible ? '' : 'none';
-  preloaded.overlay.setAttribute('aria-hidden', visible ? 'false' : 'true');
+  p.overlay.setAttribute('aria-hidden', visible ? 'false' : 'true');
   document.body.style.overflow = visible ? 'hidden' : '';
 }
 
@@ -109,26 +112,42 @@ function popupUrl(url: string): string {
   return `${url}${url.includes('?') ? '&' : '?'}hide_event_type_details=1&${POPUP_UTM}`;
 }
 
-function preloadedSrc(): string {
-  const u = new URL(popupUrl(CALENDLY_DEMO_URL));
+function preloadedSrc(url: string): string {
+  const u = new URL(popupUrl(url));
   u.searchParams.set('embed_domain', window.location.host);
   u.searchParams.set('embed_type', 'PopupText');
   return u.toString();
 }
 
-function hidePreloaded(): void {
-  if (!preloaded) return;
-  setPreloadedVisible(false);
+function hidePreloaded(p: Preloaded): void {
+  setPreloadedVisible(p, false);
   // After a booking the iframe shows the confirmation; start fresh next time.
-  if (preloadedUsed) {
-    preloaded.iframe.src = preloadedSrc();
-    preloadedUsed = false;
+  if (p.used) {
+    p.iframe.src = preloadedSrc(p.url);
+    p.used = false;
   }
 }
 
-function buildPreloaded(): void {
-  if (preloaded) return;
+let listenersAdded = false;
+
+function addGlobalListeners(): void {
+  if (listenersAdded) return;
+  listenersAdded = true;
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    preloadedPopups.forEach((p) => { if (p.open) hidePreloaded(p); });
+  });
+  window.addEventListener('message', (e) => {
+    if (e.origin !== 'https://calendly.com' ||
+        (e.data as { event?: string } | null)?.event !== 'calendly.event_scheduled') return;
+    preloadedPopups.forEach((p) => { if (e.source === p.iframe.contentWindow) p.used = true; });
+  });
+}
+
+function buildPreloaded(url: string): void {
+  if (preloadedPopups.has(url)) return;
   loadCalendlyStyles();
+  addGlobalListeners();
   const overlay = document.createElement('div');
   overlay.className = 'calendly-overlay';
   overlay.style.opacity = '0';
@@ -142,27 +161,19 @@ function buildPreloaded(): void {
     '<div class="calendly-popup-close" role="button" aria-label="Close" tabindex="0"></div>';
 
   const iframe = document.createElement('iframe');
-  iframe.src = preloadedSrc();
+  iframe.src = preloadedSrc(url);
   iframe.width = '100%';
   iframe.height = '100%';
   iframe.setAttribute('frameborder', '0');
   iframe.title = 'Select a Date & Time - Calendly';
   overlay.querySelector('.calendly-popup-content')?.appendChild(iframe);
 
-  overlay.querySelector('.calendly-close-overlay')?.addEventListener('click', hidePreloaded);
-  overlay.querySelector('.calendly-popup-close')?.addEventListener('click', hidePreloaded);
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && preloadedOpen) hidePreloaded();
-  });
-  window.addEventListener('message', (e) => {
-    if (e.origin === 'https://calendly.com' && e.source === iframe.contentWindow &&
-        (e.data as { event?: string } | null)?.event === 'calendly.event_scheduled') {
-      preloadedUsed = true;
-    }
-  });
+  const p: Preloaded = { overlay, iframe, url, used: false, open: false };
+  overlay.querySelector('.calendly-close-overlay')?.addEventListener('click', () => hidePreloaded(p));
+  overlay.querySelector('.calendly-popup-close')?.addEventListener('click', () => hidePreloaded(p));
 
   document.body.appendChild(overlay);
-  preloaded = { overlay, iframe };
+  preloadedPopups.set(url, p);
 }
 
 /**
@@ -170,31 +181,49 @@ function buildPreloaded(): void {
  * Called from CalendlyBookingTracker after consent; safe to call more than once.
  */
 export function preloadDemoPopup(): void {
-  if (typeof window === 'undefined' || preloaded) return;
+  if (typeof window === 'undefined' || preloadedPopups.has(CALENDLY_DEMO_URL)) return;
   if (NO_PRELOAD_PATHS.some((p) => window.location.pathname.startsWith(p))) return;
   const idle = (cb: () => void) =>
     'requestIdleCallback' in window ? window.requestIdleCallback(cb, { timeout: 2000 }) : setTimeout(cb, 0);
-  const start = () => setTimeout(() => idle(buildPreloaded), PRELOAD_DELAY_MS);
+  const start = () => setTimeout(() => idle(() => buildPreloaded(CALENDLY_DEMO_URL)), PRELOAD_DELAY_MS);
   if (document.readyState === 'complete') start();
   else window.addEventListener('load', start, { once: true });
 }
 
 /**
+ * Starts loading the popup a form will open on submit, while the visitor is
+ * still filling it in, so the calendar is ready when they finish. Call it again
+ * with the final URL (e.g. once the email is known); the previous form popup is
+ * replaced. openCalendlyPopup(url) with the same URL then shows it instantly.
+ */
+export function prepareCalendlyPopup(url: string): void {
+  if (typeof window === 'undefined' || url === formPopupUrl || url === CALENDLY_DEMO_URL) return;
+  const old = formPopupUrl ? preloadedPopups.get(formPopupUrl) : undefined;
+  if (old && !old.open) {
+    old.overlay.remove();
+    preloadedPopups.delete(old.url);
+  }
+  formPopupUrl = url;
+  buildPreloaded(url);
+}
+
+/**
  * Open the Calendly booking flow in a centered popup overlay.
  *
- * The default demo popup is shown from the preloaded copy when it exists. Other
- * events (request-demo with a prefilled email) go through Calendly's widget.
- * If the Calendly script has not finished loading yet, fall back to opening the
- * booking page in a new tab so the click is never a dead end.
+ * A popup preloaded for this exact URL (the demo popup, or one a form prepared)
+ * is shown instantly. Other URLs go through Calendly's widget. If the Calendly
+ * script has not finished loading yet, fall back to opening the booking page in
+ * a new tab so the click is never a dead end.
  */
 export function openCalendlyPopup(url: string = CALENDLY_DEMO_URL): void {
   if (typeof window === 'undefined') return;
   noteCalendlyEvent(url);
   loadCalendlyStyles();
 
-  if (url === CALENDLY_DEMO_URL && preloaded) {
-    setPreloadedVisible(true);
-    (preloaded.overlay.querySelector('.calendly-popup-close') as HTMLElement | null)?.focus();
+  const ready = preloadedPopups.get(url);
+  if (ready) {
+    setPreloadedVisible(ready, true);
+    (ready.overlay.querySelector('.calendly-popup-close') as HTMLElement | null)?.focus();
     return;
   }
 
