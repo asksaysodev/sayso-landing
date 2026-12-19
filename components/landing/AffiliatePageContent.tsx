@@ -1,5 +1,6 @@
 import { StepsList } from '@/components/landing/StepsList';
 import { PageHeader } from '@/components/pages/PageHeader';
+import { AffiliateApplyForm } from '@/components/landing/AffiliateApplyForm';
 
 const STEPS = [
   { id: 1, text: 'Apply to become a Sayso affiliate' },
@@ -31,7 +32,7 @@ export function AffiliatePageContent() {
         {/* How it works */}
         <section className="mt-10 space-y-6">
           <h2 className="font-hero text-xl md:text-2xl font-extrabold tracking-[-0.02em] text-[#10233A]">
-            How It Works
+            How it works
           </h2>
           <StepsList steps={STEPS} />
         </section>
@@ -41,32 +42,12 @@ export function AffiliatePageContent() {
         {/* Apply */}
         <section className="mt-10 space-y-6">
           <h2 className="font-hero text-xl md:text-2xl font-extrabold tracking-[-0.02em] text-[#10233A]">
-            Ready to Apply?
+            Ready to apply?
           </h2>
           <p className="text-base text-[#1D4871]/80 leading-relaxed">
-            Submit the form below and we&apos;ll be in touch!
+            Fill out the form, then pick a time to talk. We approve affiliates on that call.
           </p>
-          <div className="rounded-[20px] overflow-hidden bg-white shadow-card">
-            <iframe
-              src="https://asksayso.notion.site/ebd/959fb6cea4534c5c9d5858c4f38768da"
-              width="100%"
-              height="600"
-              style={{ border: 'none' }}
-              allowFullScreen
-              title="Sayso Affiliate Application"
-            />
-          </div>
-          <p className="text-sm text-[#1D4871]/60">
-            Form not loading?{' '}
-            <a
-              href="https://asksayso.notion.site/ebd/959fb6cea4534c5c9d5858c4f38768da"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-[#1D4871] transition-colors"
-            >
-              Open it directly →
-            </a>
-          </p>
+          <AffiliateApplyForm />
         </section>
 
       </div>
