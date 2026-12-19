@@ -74,6 +74,10 @@ export const whySaysoContent: WhySaysoContent = {
       answer: 'Sayso guides you during the call, not after it. Most tools analyze recordings after the conversation ends. Sayso gives you real-time prompts while the prospect is on the phone.',
     },
     {
+      question: 'Can we use Sayso with a post-call coaching tool?',
+      answer: 'Yes. Post-call tools score and review calls after they end. Sayso shows the agent what to say while the lead is still on the call. Teams that already review calls keep their tool and add Sayso for the live part.',
+    },
+    {
       question: 'Is Sayso only for new agents?',
       answer: 'No. Solo agents, team leaders, experienced agents, and ISAs all use Sayso. Even experienced agents benefit from having a safety net on tough calls.',
     },
