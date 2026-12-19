@@ -44,9 +44,6 @@ export function AffiliatePageContent() {
           <h2 className="font-hero text-xl md:text-2xl font-extrabold tracking-[-0.02em] text-[#10233A]">
             Ready to apply?
           </h2>
-          <p className="text-base text-[#1D4871]/80 leading-relaxed">
-            Fill out the form, then pick a time to talk. We approve affiliates on that call.
-          </p>
           <AffiliateApplyForm />
         </section>
 
