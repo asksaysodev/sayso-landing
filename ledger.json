@@ -9,11 +9,10 @@
       "plain": "help link now opens the new help pages"
     },
     "sayso-desktop-app": {
-      "sha": "0419c27593c4c6dbe71ff0e2b222bd946755b6c0",
-      "status": "published",
-      "at": "2026-12-11T15:53:49.753Z",
-      "pr": 302,
-      "release": 303
+      "sha": "9b34893b4474abcf76a1018b6e00ef79b1739b63",
+      "status": "held",
+      "at": "2026-12-22T19:07:59.024Z",
+      "reason": "The redesigned Coach widget makes about 23 help articles outdated, more than the 15 allowed in one automatic update. Several videos showing the old widget also can't be redone automatically."
     },
     "sayso-map": {
       "sha": "a3e3ae55456fdf705b243fb4e24cffbde8512e8f",
