@@ -30,11 +30,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "866cff4cc2ec4bae5b1e99c4a15e03d9804d0088",
+      "sha": "9373ce916bb8a72ea03ed22f942775b121cef47a",
       "status": "skipped",
-      "at": "2026-12-17T14:56:47.733Z",
+      "at": "2026-12-22T14:31:52.630Z",
       "note": "No interface files changed in this release.",
-      "plain": "faster call start, sign in fixes, and audio fixes"
+      "plain": "fixes for dropped live connections"
     }
   }
 }
