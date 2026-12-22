@@ -57,9 +57,11 @@ Every screenshot that shows a screen this release changed must be retaken. New a
 
 `<Clip>` videos in `public/help/clips/` follow the same rule: retake every one that shows a changed screen. Add a new one when the change is something a customer does (a click with a visible result), not for text or a static setting. At most 12 per release.
 
-1. Read `.docs-sync/stills/CLAUDE.md`, section "Reels". Add a shot with `reel` to a shots file and run `node harness/shoot.mjs` as above. Use 30 fps and 5 to 10 seconds (17 at most), one action at a time, with the last second still. A mouse pointer is drawn for you: `hover` a control about 0.8 seconds before you `click` it. Skip `scripts/reel.py`; it is for social posts.
+Before you record anything, list `public/help/clips/*.mp4`, pull one frame from the middle of each (command in step 3) and open it with the Read tool. Don't go by file names or captions. Any video that shows a screen this release changed is retaken. Record your answer for every existing video in `clips` in `result.json`; the publish check fails if one is missing.
+
+1. Read `.docs-sync/stills/CLAUDE.md`, section "Reels". Add a shot with `reel` to a shots file and run `node harness/shoot.mjs` as above. Use 30 fps and 5 to 10 seconds (17 at most), one action at a time, with the last second still. The first second shows the screen before the action, and the result appears only after the customer's step. A ZIP lookup, for example, starts from `"state": "cue"` with `"keep_prompts": true`, then clicks `.cw-maps__go` and types into `.cw-maps__input`; `"state": "pulse"` starts with the results already open, so use it for screenshots only. A mouse pointer is drawn for you: `hover` a control about 0.8 seconds before you `click` it. Skip `scripts/reel.py`; it is for social posts.
 2. From the repo root, build the video and its poster: `node .docs-sync/tools/scripts/docs-sync/clip.mjs <frames folder> <name> [poster second]`. Keep the name when you replace a video. Pick a poster second that shows the result.
-3. Check it: pull the start, middle and end with `ffmpeg -y -loglevel error -ss 3 -i public/help/clips/<name>.mp4 -frames:v 1 .docs-sync/check.png` and open each with the Read tool. Every step finishes, nothing is cut off, no real names.
+3. Check it: pull the first frame, the middle and the end with `ffmpeg -y -loglevel error -ss 3 -i public/help/clips/<name>.mp4 -frames:v 1 .docs-sync/check.png` and open each with the Read tool. The first frame doesn't show the result yet, every step finishes, nothing is cut off, no real names.
 4. Use it as `<Clip src="/help/clips/<name>.mp4" poster="/help/clips/<name>.webp" alt="..." caption="..." width={614} />`. The caption says what to do or what happens, in one short sentence.
 
 Record several shots files at once (up to 3 at a time) to save time.
@@ -84,6 +86,7 @@ Write `.docs-sync/result.json`:
   "plain": "3 to 10 lowercase words a 5th grader understands, saying what kind of work this release was. Examples: simple code cleanup / small map updates / new report page and small fixes.",
   "articles": [{"path": "content/help/tools/x.mdx", "action": "new" | "update", "title": "...", "change": "For updates: one short sentence a 5th grader understands, about what changed for the agent. Example: You can now save your comps as a PDF."}],
   "images": [{"path": "public/help/tools/x.webp", "action": "new" | "replace"}],
+  "clips": [{"name": "pulse-lookup", "action": "retaken" | "unchanged", "shows": "What its middle frame showed before you changed anything. For unchanged: why that screen is still current."}],
   "hold_reason": "Only when decision is hold: what you couldn't tell, in plain words a busy founder reads in 5 seconds.",
   "hold_fix": "Only when decision is hold: the one thing a person should do, in plain words."
 }

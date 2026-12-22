@@ -128,6 +128,16 @@ for (const f of images) {
   if (!['webp', 'png'].includes(format)) fail(`${f}: unexpected format ${format}`);
 }
 
+// 5. Existing videos. When a release changed any image, the agent must account for every video it could have made stale.
+if (decision === 'publish' && images.length) {
+  const listed = new Map((Array.isArray(result.clips) ? result.clips : []).map((c) => [c?.name, c]));
+  for (const f of git('ls-tree', '--name-only', base, '--', 'public/help/clips/').split('\n').filter((x) => x.endsWith('.mp4'))) {
+    const c = listed.get(path.basename(f, '.mp4'));
+    if (!c || !['retaken', 'unchanged'].includes(c.action) || !c.shows) fail(`${f}: not checked against this release (list it in "clips" in result.json)`);
+    else if (c.action === 'retaken' && !changed.includes(f)) fail(`${f}: listed as retaken but the file didn't change`);
+  }
+}
+
 const report = { pass: problems.length === 0, decision, changed, articles, images, problems };
 fs.mkdirSync('.docs-sync', { recursive: true });
 fs.writeFileSync('.docs-sync/gates.json', JSON.stringify(report, null, 2));
