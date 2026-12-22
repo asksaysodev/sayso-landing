@@ -32,8 +32,9 @@ for (const f of changed) {
 }
 const articles = changed.filter((f) => f.endsWith('.mdx'));
 const images = changed.filter((f) => f.startsWith('public/help/'));
-if (articles.filter((f) => !f.endsWith('/whats-new.mdx')).length > 15) fail(`Too many articles changed (${articles.length}).`);
-if (images.length > 40) fail(`Too many images changed (${images.length}).`);
+// Sized for a full redesign of one product. More than this is more likely a runaway edit than a real release.
+if (articles.filter((f) => !f.endsWith('/whats-new.mdx')).length > 50) fail(`Too many articles changed (${articles.length}).`);
+if (images.length > 100) fail(`Too many images and videos changed (${images.length}).`);
 for (const f of git('diff', '--name-only', '--diff-filter=D', base).split('\n').filter(Boolean)) fail('Deleted file: ' + f);
 
 // 2. Article structure, components, links and media.
@@ -115,10 +116,15 @@ for (const f of articles) {
 // 4. Images.
 for (const f of images) {
   if (!fs.existsSync(f)) continue;
-  if (f.endsWith('.mp4')) continue;
+  if (f.endsWith('.mp4')) {
+    if (fs.statSync(f).size > 3 * 1024 * 1024) fail(`${f}: over 3 MB`);
+    if (!fs.existsSync(f.replace(/\.mp4$/, '.webp'))) fail(`${f}: missing its .webp poster`);
+    continue;
+  }
   const { width, height, format } = await sharp(f).metadata();
   if (fs.statSync(f).size > 4 * 1024 * 1024) fail(`${f}: over 4 MB`);
-  if (width < 600 || height < 200) fail(`${f}: too small (${width}x${height})`);
+  // The Coach widget's bar alone is about 124 pixels tall at 2x.
+  if (width < 600 || height < 100) fail(`${f}: too small (${width}x${height})`);
   if (!['webp', 'png'].includes(format)) fail(`${f}: unexpected format ${format}`);
 }
 

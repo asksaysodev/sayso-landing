@@ -77,7 +77,7 @@ jobs:
     needs: detect
     if: needs.detect.outputs.any == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 150   # a redesign can touch 50 articles and a dozen videos
     permissions:
       contents: read
     strategy:
@@ -140,16 +140,20 @@ jobs:
               (cd .docs-sync/stills/product/sayso-map/account-app && npm ci --ignore-scripts --no-audit --no-fund) ;;
           esac
 
+      - name: Install ffmpeg (Help Center videos)
+        if: steps.diff.outputs.has_ui == 'true'
+        timeout-minutes: 5
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Install Claude Code
         if: steps.diff.outputs.has_ui == 'true'
         run: npm install -g @anthropic-ai/claude-code --no-audit --no-fund
       - name: Update the Help Center
         if: steps.diff.outputs.has_ui == 'true'
-        timeout-minutes: 30
+        timeout-minutes: 90
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          claude -p "Read .docs-sync/tools/scripts/docs-sync/AGENT.md fully and follow it exactly for the ${{ matrix.product }} production release described in .docs-sync/release/release.json. Today's date is the date of this run (use \`date +%F\`). Finish by writing .docs-sync/result.json." --model ${{ vars.DOCS_SYNC_MODEL || 'claude-opus-5-5' }} --max-turns 120 --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --disallowedTools "Read(./.docs-sync/stills/product/*/api/**),Read(./.docs-sync/stills/product/*/lib/**),Read(./.docs-sync/stills/product/*/server/**),Read(./.docs-sync/stills/product/*/supabase/**),Read(./.docs-sync/stills/product/**/.env*),WebFetch,WebSearch" --output-format text 2>&1 | tail -80
+          claude -p "Read .docs-sync/tools/scripts/docs-sync/AGENT.md fully and follow it exactly for the ${{ matrix.product }} production release described in .docs-sync/release/release.json. Today's date is the date of this run (use \`date +%F\`). Finish by writing .docs-sync/result.json." --model ${{ vars.DOCS_SYNC_MODEL || 'claude-opus-5-5' }} --max-turns 400 --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --disallowedTools "Read(./.docs-sync/stills/product/*/api/**),Read(./.docs-sync/stills/product/*/lib/**),Read(./.docs-sync/stills/product/*/server/**),Read(./.docs-sync/stills/product/*/supabase/**),Read(./.docs-sync/stills/product/**/.env*),WebFetch,WebSearch" --output-format text 2>&1 | tail -80
 
       - name: Check the draft and build the site
         id: c1
