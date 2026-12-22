@@ -59,9 +59,9 @@ export const FAQ_GROUPS: FaqGroup[] = [
           'Sayso is a desktop app that listens to your call. As the prospect talks, Cue suggests what to ask or say next in the Coach widget. Type a ZIP code and Pulse shows local market data. When the call ends, Smart Capture writes your notes, ready for your CRM. See [Cue](/help/desktop-app/cue/).',
         image: {
           src: '/full-widget.png',
-          alt: 'The Sayso window during a call, with a Cue and Smart Capture notes',
-          width: 1778,
-          height: 792,
+          alt: 'The Coach widget during a call with Pulse market data, Cue insights and Smart Capture, next to the Playbooks window',
+          width: 2380,
+          height: 1080,
         },
       },
       {
