@@ -2,11 +2,11 @@
   "version": 1,
   "products": {
     "sayso-web-app": {
-      "sha": "f91a13c5e835c00d1c3b6fe8dcf95e6ee02020b0",
-      "status": "skipped",
-      "at": "2026-12-17T14:56:29.437Z",
-      "note": "The web app's Help Center link now opens asksayso.com/help instead of the old Notion page; no article mentions the old link or needs changes.",
-      "plain": "help link now opens the new help pages"
+      "sha": "22433285c0bc2c451b8aacc9101fdcb0016ee6bc",
+      "status": "published",
+      "at": "2026-12-23T18:15:58.344Z",
+      "pr": 324,
+      "release": 325
     },
     "sayso-desktop-app": {
       "sha": "9b34893b4474abcf76a1018b6e00ef79b1739b63",
