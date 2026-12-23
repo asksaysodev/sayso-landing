@@ -1,10 +1,10 @@
 ---
 title: Find and review your conversations
-description: Every coached call is saved in Conversations with a summary, Cue's insights, your Smart Capture notes and Pulse market data.
+description: Every coached call is saved in Conversations with a summary, your Smart Capture notes, next steps, Pulse market data and Cue's insights.
 group: conversations
 order: 10
-updated: 2026-11-23
-keywords: [conversations, call history, call notes, summary, past calls, where are my notes, call log]
+updated: 2026-12-23
+keywords: [conversations, call history, call notes, summary, past calls, where are my notes, call log, next steps, appointment booked]
 ---
 
 When you stop a session in the desktop app, Sayso saves the call to <Ui>Conversations</Ui> in the web app. This is where you look back at a call, fix your notes, and send them to your CRM.
@@ -12,26 +12,31 @@ When you stop a session in the desktop app, Sayso saves the call to <Ui>Conversa
 ## Open a conversation
 
 1. In the web app, click <Ui>Conversations</Ui> in the left sidebar.
-2. Your most recent calls are at the top. Each row shows the date and time, the summary, the lead type (Buyer or Seller), the linked CRM lead if there is one, and small icons for what was captured.
+2. Your most recent calls are at the top. Calls from today show <Ui>Today</Ui> instead of the date.
 3. Click a row to open it.
+
+Each row shows the summary, the linked CRM lead (or <Ui>Add lead</Ui>), the agent's name, and these when the call has them:
+
+- <Ui>Next steps</Ui>, with a count when there's more than one. Click it to open the call on the <Ui>Next Steps</Ui> tab.
+- <Ui>Appointment booked</Ui>, with the kind of appointment when Sayso can tell (for example <Ui>Showing</Ui> or <Ui>Listing appointment</Ui>). Click it to open the <Ui>Appointment</Ui> card on the <Ui>Smart Capture</Ui> tab.
+- Six LPMAMA circles on the right. Filled circles are topics Smart Capture caught. Hover a circle to read the note, or <Ui>Not captured</Ui>. Click it to open that card on the <Ui>Smart Capture</Ui> tab.
 
 Scroll to the bottom and click <Ui>Load more</Ui> to see older calls.
 
-<Screenshot src="/help/web-app/conversations-1.webp" alt="The Conversations page with one conversation open on the Cue tab" />
+<Screenshot src="/help/web-app/conversations-1.webp" alt="The Conversations page with one conversation open on the Smart Capture tab, showing the Next steps and Appointment booked chips" />
 
 ## What's inside a conversation
 
-An open conversation has three tabs:
+A conversation opens on the <Ui>Smart Capture</Ui> tab. It has four tabs:
 
-- <Ui>Cue</Ui>: every insight Cue showed you during the call, with the time it appeared. Rate them with thumbs up or down. See [Rate Cue's insights](/help/web-app/rate-cue-insights/).
 - <Ui>Smart Capture</Ui>: your LPMAMA notes (Location, Price, Motivation, Agent, Mortgage, Appointment). You can edit them. See [Edit Smart Capture notes after a call](/help/web-app/edit-smart-capture/).
+- <Ui>Next Steps</Ui>: what you and the lead agreed to do after the call. See [Next steps from a call](/help/web-app/next-steps/).
 - <Ui>Pulse</Ui>: the market data you pulled up on the call. See [Pulse on a conversation](/help/web-app/conversation-pulse/).
-
-The icons on the right of each row show whether the call has Smart Capture notes, Market Pulse data (with the ZIP code), and whether an appointment was booked.
+- <Ui>Cue</Ui>: every insight Cue showed you during the call, with the time it appeared. Rate them with thumbs up or down. See [Rate Cue's insights](/help/web-app/rate-cue-insights/).
 
 ## New calls
 
-A new call shows up after you press Stop, with the note <Ui>New conversation. Creating summary...</Ui>. The summary appears when it's ready, without a page refresh.
+A new call shows up after you press Stop. Its summary, chips and LPMAMA circles show gray placeholders until Sayso finishes reviewing the call, and the <Ui>Smart Capture</Ui> and <Ui>Next Steps</Ui> tabs show placeholder cards. Everything appears together when it's ready, without a page refresh.
 
 ## Why isn't my call here?
 
@@ -53,5 +58,6 @@ You see your whole company's conversations, with the agent's name on each row. Y
 
 ## Related
 
+- [Next steps from a call](/help/web-app/next-steps/)
 - [Send a conversation to your CRM](/help/web-app/link-conversation-to-lead/)
 - [What's saved for each conversation](/help/web-app/what-is-saved/)
