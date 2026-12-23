@@ -29,11 +29,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "9373ce916bb8a72ea03ed22f942775b121cef47a",
+      "sha": "8fa15980d8cba33ef6dff6af7785cf6a2c109345",
       "status": "skipped",
-      "at": "2026-12-22T14:31:52.630Z",
+      "at": "2026-12-23T14:19:09.249Z",
       "note": "No interface files changed in this release.",
-      "plain": "fixes for dropped live connections"
+      "plain": "behind the scenes server key update"
     }
   }
 }
