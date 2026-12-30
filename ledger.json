@@ -2,11 +2,11 @@
   "version": 1,
   "products": {
     "sayso-web-app": {
-      "sha": "22433285c0bc2c451b8aacc9101fdcb0016ee6bc",
+      "sha": "ef7609b4f1bc86354f9eed744add9e8bf462d882",
       "status": "published",
-      "at": "2026-12-23T18:15:58.344Z",
-      "pr": 324,
-      "release": 325
+      "at": "2026-12-30T18:55:21.603Z",
+      "pr": 326,
+      "release": 327
     },
     "sayso-desktop-app": {
       "sha": "9b34893b4474abcf76a1018b6e00ef79b1739b63",
