@@ -29,11 +29,11 @@
       "release": 232
     },
     "sayso-backend": {
-      "sha": "087888c7efbc30563f5b7fdfaa23ddfaa2913bf2",
+      "sha": "86dc6c7ce7ad53c1863c36598e97a55066e9ee1e",
       "status": "skipped",
-      "at": "2026-12-23T20:44:25.084Z",
+      "at": "2026-12-30T18:56:49.670Z",
       "note": "No interface files changed in this release.",
-      "plain": ""
+      "plain": "new price plans, chat summaries, and smarter coach tips"
     }
   }
 }
